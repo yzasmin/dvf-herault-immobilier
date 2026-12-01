@@ -1,0 +1,108 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quelle est la valeur médiane d'un appartement vendu à Béziers en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "3e5a8def5d94943d43b1ea9924ffed6def6325ed106d84488c91f91c1d83113f",
+   "latence_ms": 1803,
+   "reponse": {
+    "id": "msg_011ChbfYYz5QRMdMdJa3j9dp",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01Y4kexfBwdh9oatBR5DTHeN",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Valeur médiane"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Béziers"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3603
+     },
+     "cache_creation_input_tokens": 3603,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 209,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "7486ee65ebfec2f1b01794a97899662c3dc0be6d1db260474762d3dce3745aab",
+   "latence_ms": 1613,
+   "reponse": {
+    "id": "msg_011ChbfYgp8MS8t1gTYT2Vjh",
+    "container": null,
+    "content": [
+     {
+      "text": "La valeur médiane d'un appartement vendu à Béziers en 2025 est de 100 000 €. Ce chiffre porte sur les appartements de la commune de Béziers, toutes ventes de l'année 2025 confondues.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 327
+     },
+     "cache_creation_input_tokens": 327,
+     "cache_read_input_tokens": 3603,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 80,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Combien de logements ont été vendus dans l'Hérault en 2023 ?",
+ "appels": [
+  {
+   "empreinte": "10f365a167f2b24f131d33999da1bf6f07e4291e0fade8fd1a37af5b0417907b",
+   "latence_ms": 1818,
+   "reponse": {
+    "id": "msg_011ChbfU8qA2hN7j1Bg2TRrz",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_012FiL9R1WE2Ebnz4iEwjRJq",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2023
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3597
+     },
+     "cache_creation_input_tokens": 3597,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 195,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "5a9da7b08d2a092a7e97a5182193dc8a60c254bd0562d1145c710fde0bd2558a",
+   "latence_ms": 1535,
+   "reponse": {
+    "id": "msg_011ChbfUUFDNQP2yakEBZR7x",
+    "container": null,
+    "content": [
+     {
+      "text": "En 2023, 19 601 ventes ont été enregistrées dans l'Hérault, maisons et appartements confondus, toutes communes confondues.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 287
+     },
+     "cache_creation_input_tokens": 287,
+     "cache_read_input_tokens": 3597,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 52,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

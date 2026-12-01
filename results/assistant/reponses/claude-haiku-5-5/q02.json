@@ -1,0 +1,108 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quel est le prix médian au m² d'un appartement à Montpellier en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "cd8f9e9937abf76e40c171ef540e94ef87ca74a73ac7ba59de9dc09c85c6232a",
+   "latence_ms": 1978,
+   "reponse": {
+    "id": "msg_011ChbfUbCRrZtEmbfUkXHPj",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_018h2EzRYu9evkF5EJmwEmWG",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Montpellier"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3601
+     },
+     "cache_creation_input_tokens": 3601,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 210,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "5a7ab4edf2b97e95fdfa18b7f42e92363139092731d04a8dfbc1c059e6a49b81",
+   "latence_ms": 1632,
+   "reponse": {
+    "id": "msg_011ChbfUjpLneEZy9FaugA45",
+    "container": null,
+    "content": [
+     {
+      "text": "Le prix médian au m² d'un appartement à Montpellier en 2025 est de 3 425 €. Ce chiffre porte sur les appartements vendus à Montpellier au cours de l'année 2025, tous mois confondus.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 330
+     },
+     "cache_creation_input_tokens": 330,
+     "cache_read_input_tokens": 3601,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 80,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Donne-moi l'adresse et le prix de la vente la plus chère de 2024 à Montpellier.",
+ "appels": [
+  {
+   "empreinte": "cff16bd9c790df4b4e1a3047ab164786db62012280c737023e6db6d112021370",
+   "latence_ms": 2075,
+   "reponse": {
+    "id": "msg_011ChbfazhDTGHqVQjkCPmZ7",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSkAcKEAgUGAI4AUIIdGhpbmtpbmcSDHHu6uUNC//f6mhXExoM4YcbqEejwhdbhFzLIjBflY1pl/qA9SE+ZLSG9M5DE5yfs2fb5j91poMzIYBW6WBSqtV9Zrz7uvpXqs1oHAkqrQbN/org5ca7tCeR37B3s+Ltiq6NQdIYejE0SR05ltFO0xQQzHf11//kMTjjFDgwQ37eYOOXQ2wZNj6EVYMuXMfsyvwEc1iEfdU4fdq8/F+I3ff0LMRmD4masN+A2XUdLIYKVUmfet7RWNBMfjvbBBpguzMmTcGbke6sATUQ/zUfkidA4fyKgTTd7bejbq+YSQ4v059NE7scuFvyoDPkZruW9tdxvAifgAotlwWFw03GkoU2m+c2EsWsb4aeL3SWf+SoasQJd5VDi1zfhse2EAKJIGV/ik9xxGo8yZH8l64KavSg0TpSF1A0JloZ3HTtluEla1+AD4QGDb7EoweE1X4rHvMUxsZXCjlQ9P+UAW4lrHV1TaGGoTOTUZKDaTT8EY/clgc77OObLFXnloFH8n1C49zkZ0YZeVyZ0O9aDsKSDdYqJJEhB+mdXiAzcRu08mSMJedJJkqodJOGRb/upZ8f5O8qCB8ZegSax7K3+J5x9Q/WOHeupU1sUfceCMKVJZBwhSiSN9jKZc+wsTW0vnsKB1dBVPzh8l7r387KjL8VO2SXsGMl9gO1x3fKeWr2ekKVyDJ4sn72Ve434ke8FMtB+mHqqrarE50ZUjN6gS5Q2lF609ByvCwyCEMyIB5qAlrMM56EMXmHEZmkKvXtQy14I/9vP6d04J5cm2fdVkR1CiHcbQ36yCO0Oo0ZeuKpfOQ6DUbvPZ0TMjXxGMldh7KEjHumGwLc5Eu2mE+v14ep33df47B6Ep0j0sr202wbWzbvQBA5mNzfOd7yE3LuWVOLkNHc/9ALyR39OodmA5u/i1+qgOg44Vg6kByktaOHh50jUIrV24WorIIkv9WC+kqBTy1ZuaQMVqqwfSNz7iVWTwVP3AG23RM5M7Fipiucx6CpfeFudjK8FVKWfSknrLvyHlIEigL3DoK3JJVQ67kiQZwT5n3FK4OhHpPevkEytI/KN3m/G4JG/F5sOisqzGklxBJ7CrkX4ai/beBSXcSn4hwuJdG81CivdneT74AZDGNvESXyNmlkgJ2XMneKP+3Z78K7/eF8jZHNkUy673B6uw9I7907UCRhfjERzYoYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Je ne peux pas répondre : le modèle couvre les ventes de maisons et d'appartements dans les communes de l'Hérault de 2021 à 2025, avec des indicateurs agrégés (nombre de ventes, volume d'affaires, prix au m², surface médiane), et non le détail d'une vente individuelle ni son adresse.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3606
+     },
+     "cache_creation_input_tokens": 3606,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 210,
+     "output_tokens_details": {
+      "thinking_tokens": 92
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

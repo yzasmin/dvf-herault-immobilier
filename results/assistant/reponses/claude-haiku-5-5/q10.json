@@ -1,0 +1,102 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quel est le prix médian au m² dans l'Hérault, toutes années confondues ?",
+ "appels": [
+  {
+   "empreinte": "54cba96173cacf3c7dccdf8880001f4040677848c2885ee583631dcd8db74f8a",
+   "latence_ms": 1806,
+   "reponse": {
+    "id": "msg_011ChbfWsp7EXBcfMdZwZmrW",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_0113TdffiAhD3FxdAqcgU5Gk",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3600
+     },
+     "cache_creation_input_tokens": 3600,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 194,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "4f3578092289b1ff90804009252ad2ec0de59e3f4dc5d14193e418496e67e74e",
+   "latence_ms": 1507,
+   "reponse": {
+    "id": "msg_011ChbfX1devVnpz2jmwkJdW",
+    "container": null,
+    "content": [
+     {
+      "text": "Le prix médian au m² dans l'Hérault est de 3 224 €, toutes années confondues (de 2021 à 2025), tous types de biens confondus (maisons et appartements) et toutes communes incluses.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 298
+     },
+     "cache_creation_input_tokens": 298,
+     "cache_read_input_tokens": 3600,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 74,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

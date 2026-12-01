@@ -1,0 +1,135 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Combien de ventes de logements le modèle contient-il au total ?",
+ "appels": [
+  {
+   "empreinte": "512ebd52439f83638712335d5860c291ef0922c81ee8bf37194e40f60578b22c",
+   "latence_ms": 1753,
+   "reponse": {
+    "id": "msg_011ChbfMim9GywtRsKmmoQti",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01NQETzs3rmh2RWSJB9DQVGx",
+      "input": {
+       "mesures": [
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3592
+     },
+     "cache_creation_input_tokens": 3592,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3592
+       },
+       "cache_creation_input_tokens": 3592,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 193,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 193,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "f1be9a0f1e15791502f526f15db0f2eb942a1b7b24a2997a54627e29018a52d9",
+   "latence_ms": 1315,
+   "reponse": {
+    "id": "msg_011ChbfMrHazbArJseswTDVV",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSsQUKEAgUGAI4AUIIdGhpbmtpbmcSDPeoLuA3hXv3bcIehBoM039qkOPPbcpyp50PIjCbC9SA/Pc28mXKGBdCqVetYmC1pJKjiLTe9Z6K4b/kJMYOdvh6ZD3uyU6okqCIh2AqzgRcKgB/NuABR9U9lYqQHMtuT7msxBWMLld8l+oW7Uink3YjzIqQajXy3QpnDfFVORh3KLVthuuRoZlw92vrS0FEUowg55TbrBfyrJqbMBb39tc/5XLWowS8CDLE0iZPoSY265q/RDQvZ9HgShHSgmWTHQ2YPr1PtYSOJJCcOdW4uRV6q7YAnB10e5PFIVT6eBjGOQgr5FtGp9l9J1PZRKJkbyiCoO42uXQ2C7nR7plStw99z/BDyPzkrJNQmHl9j5HmtIca2bp8WBwBxsZMIDcuEiEegxtWf2jRpFwpEXHN+e4U9JEUYzYan0TcqvowtJzbh0btV91Lg30eflerBKlBm9Br/nt2qafq5cvNp5WK892VAm5pSjCXonimGOqcuRrQveC9GRgll0jWoiaVtW34eG9lXJp88ew1yiXTXCASf2S4J6KA+FWKP30y10WK1OvCpNCMIfu/UBBd/SyG/Geme15BpQXdrIHDAT1CRam8dxOukVyBmoYlHcXlt72WmWj0c2/NxI9ZnshrEpLEp422IXXr/NBIVSf+mrHgfhsRwfsI7lSUICkX1Q2rV3YWg8tSTC65/43/ia4zBaeGjzMe8P/xHj2OnSEC3tY250N2l20HmKlsk+KlqwCOt+5PrGEHkzQoZA7n0aRUto0etr/Ij0DIhCRSligEUwFLzWPWvkS3u0LHcL1sgmuqRJFgd2USK2gri+g15BAgu8snxPdy4ZHSmU9x6rdoTFf2TO3xQLjJBJ3elVROvAwnCJI5H1dKXTCZPu1xf8veK4sHBBgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Le modèle contient **105 463** ventes de logements au total. Ce chiffre couvre toutes les années de 2021 à 2025, toutes les communes de l'Hérault et les deux types de biens (maisons et appartements).",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 283
+     },
+     "cache_creation_input_tokens": 283,
+     "cache_read_input_tokens": 3592,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 283
+       },
+       "cache_creation_input_tokens": 283,
+       "cache_read_input_tokens": 3592,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 100,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 100,
+     "output_tokens_details": {
+      "thinking_tokens": 22
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

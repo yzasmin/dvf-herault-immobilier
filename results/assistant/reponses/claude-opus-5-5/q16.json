@@ -1,0 +1,141 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quel mois de 2024 a compté le plus de ventes d'appartements, et combien ?",
+ "appels": [
+  {
+   "empreinte": "3bc0165bc6b0d89a6c9061ef77dc5d1e2df59fa1b9bcde3bb77999d26f24a4e9",
+   "latence_ms": 2398,
+   "reponse": {
+    "id": "msg_011ChbfPuQuuzZjbFt5KpNWS",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01XL3pgqw4r9z3qgYoi7oriR",
+      "input": {
+       "mesures": [
+        "Nb ventes"
+       ],
+       "axes": [
+        "mois"
+       ],
+       "filtres": {
+        "annees": [
+         2024
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "Nb ventes",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3601
+     },
+     "cache_creation_input_tokens": 3601,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3601
+       },
+       "cache_creation_input_tokens": 3601,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 211,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 211,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "ed99dd254c995608d6cbf006dbd608040b8c913e38a19dcc81b6d9d9fe041650",
+   "latence_ms": 1578,
+   "reponse": {
+    "id": "msg_011ChbfQ62PLPFMAcNBa51Da",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQStgUKEAgUGAI4AUIIdGhpbmtpbmcSDKDUyorFtuKpUY3gcRoMNazHlpNRyml/AdUnIjCRYk02eKtgHLzipGLU+NIJqVQxfaxBTx749YwxwOY3GQtWhM0XFIUlgYnshEeEN3Mq0wRKXGfE18A7R/9YdfdR/xp3Cmph9+IDrcYU+GOCuvWtrS1TC7Ai9/5edAqnAPjW5YGUJkbM9sU1R8UXP1TrMKbByMabqs2ENG9StPatANDm3tyPU/9+l3NEIJ/oPhqPUf7F8Yf9vgnvwFZ/y92g/uTTk9clMjUTYKsHDpkUOK4RxH4jTva18aoIyCohZbOXhN1S8pPFRPMs+SMpIeXZ6yT93fkb0NravrGaR0B2DNACOcytR+8n4ihEalc59gqy5zjmzF0XqvXvQOX2SJai9LE4VtPCFpW4pXZtHNxpdgP3Cl9C6nSz3P8cUnj6US0jjwpt+6q8ENTTqfIQuScfJLCzLbNYvkchVIkHEcZ3oAYqiJt7+U18e9XbKBWDvb2XhyK28xvyzKn915naGNk2+dlQ1Sf67t7M2yPMhoTwje/EuYji9B7nJmJHYhE9QkudKUEvBgupUBLWGLj+AEr41xgoQHxKF1iNzrXcouU9hGL2uZpY+x6wCnph7FmqQssacI0LT/a3Dp/heRS7isUet+qIAkk9cmyphdb7Ti5J67Ghk3yWR2KpKkJCzQdu0QpuuVLizfiyDJWYHOocq/9iBPp/bjAmpSu3jw+Fz0H4Pj5XtBbe36nULAVRuT/rxaTC9pknudnLmvnvYHpHDS4KyovkIjLdh25rnB5RDKeXzpn//aom21fwnAtYM+xWpxc7kOpRwD2R4jnW+ByYIQJG69TAMYPhXnNvlY+U7tc18/fvNR6pTcSfRCYOzRbfHpAf2bh+kXwnQnxFdc+heE8zXa2HzQYnGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Dans l'ensemble des communes de l'Hérault, c'est **décembre 2024** qui a compté le plus de ventes d'appartements, avec **1 014 ventes**. Juillet suit avec 968 ventes, puis septembre avec 911.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 548
+     },
+     "cache_creation_input_tokens": 548,
+     "cache_read_input_tokens": 3601,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 548
+       },
+       "cache_creation_input_tokens": 548,
+       "cache_read_input_tokens": 3601,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 109,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 109,
+     "output_tokens_details": {
+      "thinking_tokens": 21
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

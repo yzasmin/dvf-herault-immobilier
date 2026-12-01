@@ -1,0 +1,150 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quel rang occupe Montpellier parmi les communes où les appartements sont les plus chers au m² en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "a18809bd3c0e4af666c8451c1af759dfc244374a54323ddb66ce9f65057863b0",
+   "latence_ms": 3646,
+   "reponse": {
+    "id": "msg_011ChbfLY3gmAAUbWiViv98v",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS2QYKEAgUGAI4AUIIdGhpbmtpbmcSDGDnkvnkQaS+VFN2aBoMlfenx2sWfx7HZjXsIjC1rb8hw7zpSoNAzCJ27t4tQPXZONBqRm4pKAnMDvzIdHWQUjxxJPzm+NikQ9I2oXAq9gXMIYVZST6FFjVNvVAo9eHYWUd2iouH7YpdbeAv9F7T4BJODky+xpBxRP20WmO3nZlKMxYaI5AoAtQLuwLqY/F07Qh+Y2H4wcxw7b6TyTOfOIeWgcJG5K8qkh+Mz4yNb+dzFuNMS8fTQkdrAyZTAQWDaj5ea8eHR7i8GO6MqdH0VYLrxY+6SyDiXDo7HEuU6aaQ14lqlUNYQqO2ZKxHe2ANeMLPjtnU/kL0gpAupZ+ssBdC7iH4Cz50KH8lDXH+lBLfS9dtHGcFlwyBOW8EeOfjLOh0o8lldXC3+G/MGZjNqzqxDk8B8Zc75rtIrqibHzick70mkLPJuHlJm81X8cgJJbQDgbpx6bWP4fPhgXsF+Q6rmR3PUnR13IBn7RGIJIHa4BAhsMvQBx6m7i5KNNuBHQKiTnyKI3EyFJ4M97DlIHoxJ1eqlH8AxvNt5/OQWanBHuBBXsdkCCMlwOU1FuwYFIXJGb3VnpHrCcVej/dsUeEjUOFlx3tRKsaiHfuzWjAPfQScMRY+YyHaodDbOZwEEv6lxnm4ZvfpkdgygIRG1EDqS7rdU8a4GxuxUpmENd7Wl7WJMWDBLbgSn91E4m8BWvPxdvC2XO5yu/czjLnfi8ECS3oqNmdIz6mOIPJJkoBUvP6Nn2rX+ho00OkJnQsgFGOrRRh3OgrE9n9cyOeaIbHg2kJse9Vm9/NclJJleP/bGImZv8HR2BEzhEtpL/hMoImaYVKVf9ZMkwxzL6yaM3kuYjETYeD/y2/3cu0wOU+JyEt8+EVgTHfLAnAmA5MJeK4V3ODqVRofztACypwo5gh9FqUuGPqWpk78ATp5UIfKpTMZ5HJNYJz+8sNWDG6/O0naM1avRrYNP+o7Yw/6BLfNhlVOwtj00ewQF/SpLGp+z+GOLE+oxfkbJq5vLfS0WO43FnxwISafeN2s2eGmen8zPaazzEKFLipkcs76UxGdV6+6ac9r+aDes61njiLmEuyYQm30nOg8ragJZ56CsAAz69oF9BgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "id": "toolu_0195UncSMKzF7UkF7vKS21GW",
+      "input": {
+       "mesures": [
+        "Rang prix commune",
+        "Prix m² médian publiable",
+        "Nb ventes"
+       ],
+       "axes": [
+        "commune"
+       ],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Montpellier"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3611
+     },
+     "cache_creation_input_tokens": 3611,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3611
+       },
+       "cache_creation_input_tokens": 3611,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 327,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 327,
+     "output_tokens_details": {
+      "thinking_tokens": 93
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "7b45b2f70c69dc39e040c5c4bf08de42a522767f53e01b57b463b63c7c04cf93",
+   "latence_ms": 2140,
+   "reponse": {
+    "id": "msg_011ChbfLonV9ZftCr1DtVSi8",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSuQYKEAgUGAI4AUIIdGhpbmtpbmcSDA7n99+4EoVdd1p7/hoMbttTAEEbYxEl4OFRIjDR5+Nl0Bmvtwolwi2U71z14OjbErSNyeyn1ZcQESdpMwDd0634HwXH3d1Ik6rdGVIq1gUPRT3BvPB7FhX0zNxoxrSyjrPBz22gu5R3/qgO4MK1lTjwBwQw5R8CCl0M/FByC6KCn406rkteDLfZIcDwzZW47yAdRd+fPs9qVmV7/OS13eHyAzB+Sma9mK2F8hffp4X2ePsyrWB9+aLMOvtwz4CLgRqPwRstxIfbXnKegIiUHYddzj1zx+NL15uqv/SOD13twPsOEalTqbd4oiXgNb5A/t4naGqkR6xQ54HUb8Fv7b3ANJyVGF81cGXZmo7x0giTvYgTHANcru9eIqzK86GPUeYgPRqzL5V5tT+RYADuiCpSjEwOJK2fpa3udPCGz7UyEB5kHoSOnX/HdkX4KIWRthoXROw0UZihwQv0MYbORSh1f9be7+gebDj6s0c+iwDbQb31tHyGCr5ydPD6KtsnXzSZjKxjfqdKD74UQmt9sZv/HadHjo3K/NfEJVfn5MxxgUmGAcUKEDVkfQjOUH1qckPwI8VtxfSqVjfBDeFXGBNQpgXWnXHgLdgwCcHoGtbet/tBYV4zAfJFhLEW34dFnWCTnzVC7PnWYbTI4caHoxD4IVWz+BZ4f2WsSiQwqMQiGdlIX8hyapD9+sMbfv6oFmy0uo9FllwSUvubgR1X2PijR43L8EGkChvCgS3sKNQwzJZL/3YUhv86xQ9mA5vhqKRsZajM+uKYyxWDvrnqdmLVn6Tq4W1MYuq8ssBeyDzEI2oDhV5k21nHV5rLpFuNemA6V/xw+0akPBrMbvzK5uijaDPPs3sUYR0Ru4fXE3Mal7afV9Mq73VTmDBaQnYOvY8UM+jNIT7o3kh9uyM8lbhbk9sE5u1IRX8aFYwZkIP60+wcfhb+51jlf17XDU9ct+CEQJoJoLfCN64bwMrPzJbf4FUYPXDnm7OrfKHPbjwOXZ6JW2EbjlYC+rZg0u0bYmrVhBSnHouqxVtA2eyyw+RSPoGCm8gBhlyoBM5Wlqy/msOcsGsYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2025, Montpellier est **17e** parmi les communes de l'Hérault où les appartements coûtent le plus cher au m². Le prix médian y est de 3 425 € le m², calculé sur 3 976 ventes. Ce classement ne compte que les communes ayant enregistré au moins 30 ventes d'appartements en 2025 : sous ce seuil, le prix médian n'est pas publié.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 486
+     },
+     "cache_creation_input_tokens": 486,
+     "cache_read_input_tokens": 3611,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 486
+       },
+       "cache_creation_input_tokens": 486,
+       "cache_read_input_tokens": 3611,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 185,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 185,
+     "output_tokens_details": {
+      "thinking_tokens": 45
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

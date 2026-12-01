@@ -1,0 +1,112 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Compare le prix médian au m² des maisons à Montpellier et à Béziers en 2025.",
+ "appels": [
+  {
+   "empreinte": "86e25ca5d6ad67455fc39fbbad3e3ca6a8e35ea36f569eecfbfdcda99828a1b2",
+   "latence_ms": 1920,
+   "reponse": {
+    "id": "msg_011ChbfZQDGMCtAykFYwDhT3",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01M6EpZVfXCHUzYckj38DC5y",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian publiable",
+        "Nb ventes"
+       ],
+       "axes": [
+        "commune"
+       ],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Montpellier",
+         "Béziers"
+        ],
+        "types_bien": [
+         "Maison"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3602
+     },
+     "cache_creation_input_tokens": 3602,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 229,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "9c8f54035203235ebf32ada29e86c341e0bd2854d883a5c5f2cd0796174f52ff",
+   "latence_ms": 1567,
+   "reponse": {
+    "id": "msg_011ChbfZYpCUhkGvjLBvfdCb",
+    "container": null,
+    "content": [
+     {
+      "text": "En 2025, le prix médian au m² des maisons est de 3 809 € à Montpellier (455 ventes) et de 2 267 € à Béziers (496 ventes). Le périmètre est limité aux maisons vendues en 2025 dans ces deux communes.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 427
+     },
+     "cache_creation_input_tokens": 427,
+     "cache_read_input_tokens": 3602,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 91,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

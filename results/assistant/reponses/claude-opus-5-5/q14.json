@@ -1,0 +1,138 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Donne-moi le premier et le troisième quartile du prix au m² en 2022.",
+ "appels": [
+  {
+   "empreinte": "c9c6bc187cffdb604f4f519bb2594da1633181d940767fc8a057fc581038ca96",
+   "latence_ms": 1970,
+   "reponse": {
+    "id": "msg_011ChbfPNeUbshmjZ9wDWmfs",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_0178Zm8WKCSynbeAaC7R7fh8",
+      "input": {
+       "mesures": [
+        "Prix m² 1er quartile",
+        "Prix m² 3e quartile"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2022
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3598
+     },
+     "cache_creation_input_tokens": 3598,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3598
+       },
+       "cache_creation_input_tokens": 3598,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 213,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 213,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "f70aac0cfac05a2005892b766cc8e6d093b293c44e5eced472e24edec4f213ce",
+   "latence_ms": 1514,
+   "reponse": {
+    "id": "msg_011ChbfPWzXBXjrKUENKTeiP",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSuwUKEAgUGAI4AUIIdGhpbmtpbmcSDPozEzMvoqhs3MLwLRoM4sV611mB76uGu0nCIjDa4ptcLmc/VmViPfyxbmL0EQzC6FiJd4FqVr/LZd/Ge7yWw5cO5hNk/YaOmEZQTJYq2AQkfc2gzXMba0/CU+rglxAS8W90SdHy0agUk3UMPgmucUDL2LclXKUXW367XbXAu4AQDREaFseXUXK14CNahNfdEZyOgyx0GyilQ7BfQ9SgbdFm9eqQ9ukV6vcnGPt4xYB+NFp2XL9AVcAlOcmlaSkSuLZ0N+OvRmcE5Dg+bE1ThWZSaubpAG+VcuEdPmNfy+CDGFl7xEd5KlbPmI0aWPiT1VJXMB6cZ1IfSW1ZhZla1EV+wWHJW2vOI/V7Ouhmsln3yATi7Wil5MMYnJTAWIxGUNhlGSwfpAEe5iKo0EUw2bSzMNcNttuBWbOWgFu8qB2PLAST2nozNOGwwahos15EdpPe8WslKaO645TZssxHaddevg+DaUL4QMap7tkgoKd5+LhXdhJU5F69JVFmCAVo5QFoBW72E+IxojJDJwYUNwwu8I0vOW31vLKJM5E+REQMb225x8dx1jhqBFtDB/8bXkM02AOOxx31t1l62sxTdld1Z3k2YN1HNJBrG9i/Tkw1WeyR576nQRvibNYBhAOLtfWWL4MD6JlvWEBwjrdjy3pE/n7z2AXoxNKbNQ53PoUZhBsjpOdDCcv9l8kWLpVGGRvrgQ+28Hab2DePvKVDYiGX2ALGA75gEWfDRmy8zoBiXlyATttT12RUuYE9rmCrkBtlNf7wQEcE/0gwJGSVF2ibSeWjaEihyiqSxCbwXO2POP47yJCDsN5ECCVAF4BUD1Z+n15PHF/uK2VcgV9+wYWVvSoviQZ+FL/krpuh5vWUqVkavUhHMvIEZTBGry50q92OqMY4ifwYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2022, le prix au m² des logements vendus dans l'Hérault avait un premier quartile de **2 365 €** et un troisième quartile de **4 194 €**. Ces chiffres portent sur l'ensemble des communes, maisons et appartements confondus.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 340
+     },
+     "cache_creation_input_tokens": 340,
+     "cache_read_input_tokens": 3598,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 340
+       },
+       "cache_creation_input_tokens": 340,
+       "cache_read_input_tokens": 3598,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 116,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 116,
+     "output_tokens_details": {
+      "thinking_tokens": 24
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "prix m2 appart a sete en 2021",
+ "appels": [
+  {
+   "empreinte": "2ff116e9f6bc93b4cf2b446ca87fd94ec976e34c22ba52ec1101252e2bf13eca",
+   "latence_ms": 2162,
+   "reponse": {
+    "id": "msg_011ChbfQqxaERFyaJSwyH6ZQ",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01Hrf3bPmkufP7i4XfzGp8BH",
+      "input": {
+       "mesures": [
+        "Prix m² médian",
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2021
+        ],
+        "mois": [],
+        "communes": [
+         "Sète"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3584
+     },
+     "cache_creation_input_tokens": 3584,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3584
+       },
+       "cache_creation_input_tokens": 3584,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 216,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 216,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "f03d3bc562c2342688573ca459b37431294b9b17709f6fb9ff898fd59dd12eac",
+   "latence_ms": 1853,
+   "reponse": {
+    "id": "msg_011ChbfQzxJuLHnJEqidiABf",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS3gUKEAgUGAI4AUIIdGhpbmtpbmcSDE0r1VeohCP/kNuhuBoMxi3mn3A0HJQXv4dTIjAG1msF1ooIui8BNxe7Fn1JwXuYyJQOUUOQz5Wy9WGbk8K59MS+yXP+jRDU+X1OC+4q+wS643xRUNCWtztvL/KmMOPl40TVjyJ0i08OlQ79CvHijPeRtbF9oXGk1udiLNG6f3H9k1tgXO3vYrMw0QF4nXIsQm9HWcjL3T2aolviLrm79sZczf11HUxHBQqQU3ATkx199SCNfjkAsZtZ2FQFbTbqPTW9nel4abKt1q8y0ofjNjYHT1noTr6ejNU8cvA/m0FH2WAziLgcNutBgWiZ/eaVLHZKjS9vO8besBRTS7eYx2pjBr0L34kebm2Zkc+rytpC2LiKI6vlVPuEZ2SAR9MmoPsnZAp3ioPrbUL+I6wsmSPP+D2ycy2Xw6WpeXnUgVeBwuO9Wa3MDy3rFUeaiag/FkfJp+nKn7y9AzpdfD+qDQODvROC9q0j1lSZHRVp1fuEIQKqcFL0gRE2B9eS6iNurlIc8e4bduaJ4MXC1EvqziZcMejrbYWfN2uQbDVEhZL+NhIfRblOUj83omUCL9zv4gS4/YZS11TtBlERj03s5MEXNzEeuCm0KDsvx64C1AcFZkLlT8+MbldWJbWJsr3eOQxNVN36GxGZyhDJHqr8D/+KS2xPSEoJfi8NyUHn7gLr1fZrLgo1I0HejgUwZqD/G4sbO0uXRMCr5SZJ4m3wMPASL45ac8FaqhLWZ2iTw/asa5Pq/QxD/g9X1hHyL4/ReSXQke7XZkdygQz6+eXkw54q2HJk3ju+oN+2dYFdJxR6IZSI43lQMNhEmXrHaWx45UcENoepFFB86crdXJVLq8uE37l6YpgOKhpv1tKNy3NnSZrtCRmoR9nl6IbWMl9xxRIejr6e4PITXQpMggmgzsU+7KzSSLOQL1iaDZmAzsoVrSmPAZmQnMw3xRgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2021, à Sète, le **prix médian des appartements était de 2 898 € le m²**. Ce chiffre repose sur 1 160 ventes d'appartements enregistrées dans la commune cette année-là.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 351
+     },
+     "cache_creation_input_tokens": 351,
+     "cache_read_input_tokens": 3584,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 351
+       },
+       "cache_creation_input_tokens": 351,
+       "cache_read_input_tokens": 3584,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 114,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 114,
+     "output_tokens_details": {
+      "thinking_tokens": 39
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quel est le prix médian au m² dans l'Hérault, toutes années confondues ?",
+ "appels": [
+  {
+   "empreinte": "2f9e207aa4b551f592483725248d83e2666fdfa49bccf410b9c5e59a7fc1fca0",
+   "latence_ms": 1773,
+   "reponse": {
+    "id": "msg_011ChbfNFSsBZjEq7q7Mo7bq",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01DTJvUvWGmTHuchA2WVvrPW",
+      "input": {
+       "mesures": [
+        "Prix m² médian"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3600
+     },
+     "cache_creation_input_tokens": 3600,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3600
+       },
+       "cache_creation_input_tokens": 3600,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 194,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 194,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "d9589893443285c92d17f65a0c74be08fcb840f1b53ca54db87314ff92e30aa5",
+   "latence_ms": 1250,
+   "reponse": {
+    "id": "msg_011ChbfNP31yiTVZc2TtU3Gx",
+    "container": null,
+    "content": [
+     {
+      "text": "Dans l'Hérault, le prix médian au m² est de 3 224 €. Ce chiffre couvre toutes les années de 2021 à 2025, toutes les communes du département et les deux types de logement (maisons et appartements).",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 298
+     },
+     "cache_creation_input_tokens": 298,
+     "cache_read_input_tokens": 3600,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 298
+       },
+       "cache_creation_input_tokens": 298,
+       "cache_read_input_tokens": 3600,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 79,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 79,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

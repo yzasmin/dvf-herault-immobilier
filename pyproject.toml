@@ -16,6 +16,9 @@ dependencies = [
 ]
 
 [dependency-groups]
+assistant = [
+    "anthropic>=1.15",
+]
 dev = [
     "pytest>=8",
     "jupyter>=1.1",
@@ -32,3 +35,4 @@ line-length = 110
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]

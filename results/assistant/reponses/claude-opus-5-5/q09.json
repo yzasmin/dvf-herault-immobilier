@@ -1,0 +1,139 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quelle est la surface médiane des appartements vendus en 2021 ?",
+ "appels": [
+  {
+   "empreinte": "5a9b52be6806d9c8d6d2ef24db4dc87011d5a516186731f1f2baaae03fc83f82",
+   "latence_ms": 1931,
+   "reponse": {
+    "id": "msg_011ChbfMxE1eDfANhShJ8GeZ",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01SpsZA4vWAu3H37Ao1rWGao",
+      "input": {
+       "mesures": [
+        "Surface médiane"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2021
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3595
+     },
+     "cache_creation_input_tokens": 3595,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3595
+       },
+       "cache_creation_input_tokens": 3595,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 202,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 202,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "79487ab8d668168582e18392e71051c4cee2719817331ee0c5f2f43df979274e",
+   "latence_ms": 2138,
+   "reponse": {
+    "id": "msg_011ChbfN6FTqYpxAQb42iXwr",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS1gYKEAgUGAI4AUIIdGhpbmtpbmcSDArbeoC4rudNeBwRzRoM4ME+a2JfHMBcZQWTIjCAsUbOtwA2EgOChSnkieMgFzkHAdkeXJaHrt6uDlfu+xX6coUOhUtc8h3t44ji/YEq8wVhlzER0IIVdzeX67UXWgbtYMVeAqPjjznVFVl+9TcqwzkX4C+oVrvsX35Gh381SgSLLSypyY7d7mY9GpQ1azmlZGB0tY8rWfLVMLwwenCITGcPsGhUVjfGSDXFuUKZVQYab8CFpNriOU+Ki92Qndo8+aj0RRf6czkcyxEumY1dqpHUCuTVayHGRs6zkLJeqyQyWhxoESyM5nyoIwt+2D1raoc81euKhWNSEJKslVjKiMkKgJ3UxhXul/myPb2FQRX8QJ2oGrZ5tMEcO2NMqClmisbyx5YbyG13Hxzeu4RkkBBWUa6JHchO8XEwJzEN2B2mcdNabPSu3nwifnJQsLvlH8z8xxfrCMlk1FV5koyrbyI/asS8+ApLbkxHxLa8A2fwhBPyOkEM9zUsL0mnxQ9NvF6VVijmNEiLKKPUJ9467Ml4MSBZXbKWxTYRlMujpQoNw5SKlQsKwFt9PJJ37rEZKFg7hNERfpUOCBzTzcjAQFeSkmO23z6FOUn7ZUB/rXKm9Iw563yRHbCZMLPpqfkLAS3v1KlqKJeCLXNNN90CH7ayPz0pJykMwgf4VGACQAE7X4S4MLzr0w1EiRZ3Dwvomygiq5KvIxjVEUI59/y43O6BHfGVq9Zi+TKo/Oam53sXh0VgWFT3AphHBDa6+H3+ItT2yEfIWp5lf8mlRtVvqTgvI2CeWg+vU/vab+8R8Tzo+gnbuRJMDMMvy5KJEK5TMxc5DcmVSkKcOj6o3uZ+54PTpK8K+62YOty2qEjJr5Ch0PFrZghO4F/rHgHsXqT8jkw8pfwf1Km4lc1h96QlaomcByxiTlVSbR9nw0Uk330DDBZ0CF3OZVGStqR7Q0CDlHorfPPjupw2jCCDodVvG6+FOZr5YEfmtTOeTjb4Lj4zYGujTH1g88cht2MnKGKAYdYPiNrxAwT8dUK10IsirvUguRHoge9fPv+M2R7aAZbtKRa7+HYZgNOOV7itOmCY6efZS/JDz3wVSMj40oTdHsQx8RgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2021, la surface médiane des appartements vendus dans l'Hérault était de **45 m²**. Ce chiffre porte sur **toutes les communes du département, sur l'ensemble de l'année**.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 304
+     },
+     "cache_creation_input_tokens": 304,
+     "cache_read_input_tokens": 3595,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 304
+       },
+       "cache_creation_input_tokens": 304,
+       "cache_read_input_tokens": 3595,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 169,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 169,
+     "output_tokens_details": {
+      "thinking_tokens": 97
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

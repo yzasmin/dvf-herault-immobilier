@@ -1,0 +1,49 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Combien de logements sociaux y a-t-il à Montpellier ?",
+ "appels": [
+  {
+   "empreinte": "986be5cd5d5920643e2b832c941c2f1d8632b38fb95e810a8bb2413958131640",
+   "latence_ms": 1933,
+   "reponse": {
+    "id": "msg_011ChbfaGm5ZcfxTgboL74av",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSugYKEAgUGAI4AUIIdGhpbmtpbmcSDC8dRnurIOzGe3Z96RoMRWhDQ2nrcToBY+E0IjAgXyMlruBbgE641cm8UlNqL9s61cQlZ80Va/iVFFcJAueCVaJJU8ZVKUWPnSFhc5Yq1wU/HMQoS9OxsU9euVIgjAhfgbp7ek5as0Ug4fmeCdPENAopsCHZhrvP2Pd9c2H/hMHzVcgAZ51c98KBrFr1MW5mIVaThz+5czXoxltzFzIybdTK65YjihdIxejY5ByLF4V/PIYp7VtsCFVQK6tC2dTgAnDx+lD0ZLtzgJPa4RFS4iT8sIOD/wrHt1/w2GOmWibFeNRMJnMOKUGMZtoqjehXXqY7+K66OcMoq7ttRxa3mIy1eyYmABeNtLA2RUevXEPom6kFzJqInB2/p/VkT8XARcgU/Qdd8mMNnTAqjvjnBOud0k3sgDY0ypAfFSUIRldPpAhYi0SLsl7yrgBJS4XimEQRz6OntIM+gVe/XVW8XI5g+R5pxXYqoxmcnfoy1Fw3cPCGGx23LpbIUw0iBaFOd8gTiNaPrJ+BchvDzzzl0xFy6VvjHD4uOQjWHRyI/9/WTgRhMcEJHt1gwseFnyNELSg25Z5n10UdDaieoOAwMr93k9odg3yX0maPwLInw0zZc2FJP7r0D993XlTU3eBCFp/Xa3UDRIGYFhWq8f4wwWuvgfJWvs1nVb4vHeR1uUqlDT5MhxciYT9+oVE7o2a3igXy50uSUGhOnZy+dLUg6OhgFpUkO424fEfDuf1bLuucDY841+gwb6z9MK06x4glcgbT5uvukm56VmwUTvStQW5hl+68D+7gLm9V9BSrBpjDhzx2NOGF1ppA7v2J84933sGz8fDf6J43k2zg0MiGxisbiaa6gAd51xeaGSJZ8Zi+d5RHaQa5traVAMfHGl4nCf+rksDRjOWkjEvUNi648GA8ickj8UlHQ/MRCrvzKDEN9zdEx6b4lSalRoGlQHsnsoMZIcb2Itn4eFlt6VL7JZanMq37IYZD6yfl4aiOnrCNuHVxnNKlAM/zrZI5GSttCO9A0+UW+XBnhX+x1latDp+yKafui0IzGhGjw9xl3/ztDi36dPhFGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Je ne peux pas répondre : le modèle couvre uniquement les ventes de logements (maisons et appartements) issues des Demandes de valeurs foncières dans l'Hérault, de 2021 à 2025, et ne contient pas de données sur le logement social.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3594
+     },
+     "cache_creation_input_tokens": 3594,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 154,
+     "output_tokens_details": {
+      "thinking_tokens": 63
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

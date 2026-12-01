@@ -1,0 +1,63 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quel sera le prix médian au m² des appartements à Montpellier en 2027 ?",
+ "appels": [
+  {
+   "empreinte": "190e1c6d390c9c5ee14ea887807916d77bfe87032c7a8093ecc8c9acf8fe69d2",
+   "latence_ms": 3872,
+   "reponse": {
+    "id": "msg_011ChbfRxgRLH8XeVXBtQeBs",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSkwgKEAgUGAI4AUIIdGhpbmtpbmcSDA+soFqClAL3Uutk9hoMqPBKAd2PFWCi3b9LIjB6IDSJdu0uMPcUwDPDfAiqSgX5/VVwLMC04AidOm1pP1OgnpZq/7BPUN+oGr+tUE8qsAdr+kbPRvEwO7Jg8R9XRyoh8Og6Jm/Xf5uSeCVLmpVCzeVO8lnNx5m82LKgyytDkYyq58oS8Rq0E8miYMJdL4IfbfAkStuqBNvwGAsZ4IHfC5Joh8S3jdp98fVM35s/0y7U0MBsdd0wZCoH28fJEkiVXeSyXGEvN5a4y/GLJLy7ki/0xJkGV+p1mbx1i7y0w7uJO/JUIVaY/+STOJJtLP7MeGUlMU1Bsn7epG2mjVsTvc785AKloSoyBn5XT/1864aYCZqf0zUw23SQKCY9RnuJ/3jhtDHFcYFqZQYNeyj6Ymj5rczaWtetaUvf1puTi9qUaNnhwvLb/RNv8XmDdkJkOnHxB7Toqy4AnIcWpeHe0N5nzcU11f03p3Sh2gse8KvYrRMnyYuYNWNLJRg4byBaAVSSpD7uEbQdfh1v0Dxk9RzR112hB93OgcktSxtgrxa4TbBmJusKYhxrAe/e9DxI3uhwHfSC8IhD35jXl7U01OWxTO2Pj89OsVRjJnRX9IbSLXg2o9gQwHY0aZbtvMM7JrY+TDY8rPrjrhiJUR376KSXdktx9fcOD+1+I9keoSGKiG3KUpwRwqu5GSlnDeNNwmjZt6upkVfXRhGn9BybjRAHkp7NkuIDQcKAi8Q6LBKi1oJhuXqXAeAxRPTbK7yBqLAuouS69N4z+OeLRW7ITT6zsjwJTVG6DJcH5Fp5VQCBa9ozlEskdmeKOafBM+Oj2rn22aZwxYaNBg0NqB/sW8env5hugEUsy/mDRkN3UPYEwyNYGEnN63Pt/35UrOcqtSA5HAqoGrSFismamz3hnATo6EO1H/6AxZfQ1vHOJclZI6gAZz1yV6UThfYzWJ7mZWZ/c5Qzm9T0u5LmINHKg+c6So8A9JiO5edGVhicDFMYC4v38o+Z29Ue83C2f47aeTz6bX+psXKnrOvVPqoPx38YDMcHRD1jjYxSOlcjZDy+TC+euq+rZld/8VXrxKbysIaenpIpkPAgmddUlonCqwtbhZrRhsn8bt/01woggTeBj+KgsDkgAi0/BECuRcC/wkXXVNviLF16xkxmd79I93BtsjZBIJJa3sDo4OL6iUe+57on7r18Mvh/yG776/So3jZNXPhHnX9VmxyzbxQVmopiT3irAmHtmucJSU5oeqGuh/kjR5PIw/tb5GnIXhFtNfGH6n+IU5G7YvR8tbZK5szObL3AX8/A+e/OLa2JE50bl7wNKR+/JOkqtiyiHzF39ewe9zzNeuUO7eXc88DqXxgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Je ne peux pas répondre, car le modèle ne fait pas de prévisions. Il couvre uniquement les ventes de maisons et d'appartements enregistrées dans les Demandes de valeurs foncières (DVF) pour les communes de l'Hérault, de 2021 à 2025. Je peux en revanche vous donner le prix médian au m² des appartements à Montpellier pour 2025 ou son évolution depuis 2021.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3600
+     },
+     "cache_creation_input_tokens": 3600,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3600
+       },
+       "cache_creation_input_tokens": 3600,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 294,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 294,
+     "output_tokens_details": {
+      "thinking_tokens": 143
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

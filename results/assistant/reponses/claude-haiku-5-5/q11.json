@@ -1,0 +1,111 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "De combien le nombre de ventes a-t-il baissé en 2023 par rapport à 2022 ?",
+ "appels": [
+  {
+   "empreinte": "b2fab6caf1800a0c23cca2b2b2440c61db1a8e1b88eadf49d50c8c2ebb878cdf",
+   "latence_ms": 2360,
+   "reponse": {
+    "id": "msg_011ChbfX83rpxHqXBVUMMA6S",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSjAcKEAgUGAI4AUIIdGhpbmtpbmcSDIDE88imWPHwnk289xoMa5R5tFWAaCW6Ro4FIjCmmtYyCD6sUDSCYLqdBGCfKv5EXDOdRXimOciPJSfCIxdpcbVtkkre9Yacf1cQh9QqqQYWX1sCmhI8WTZW8dGyye7tLZ/9oaPCZ35CQQ49uCH1zn6nt1VG7Ayj8QxZFqHPVnbuRUqFeVwIiTcTYzeUqdQOJ2sI4D4A986k5vlUyAa4KkeIos2doVqB7iPJw9DxTQ53eAecTgK+8QMYFy1aDXc+0jVSgYyAWbW2nM/+wr5oEEWvQp55pYoqGpRasTz1TG9EM69URSkZvQT2/r8UFz3FLrl1vG5dV8b57b3gHMJ3XdtyPYjs29XRq6s1eVOP8zH3a8xOzoVyyK/3El9eKCivDYOoRV4kFTArGiaiOzI05LiYgWwYnKJmaaSJfKEolqVcG6ZgoPckjk/OqPOY1F4uM9xVyUjkCv1lUYq3uusInbzBUZWquHdoq9msXO7+bPQ8YfruXz/gW6MMIJ/zcHtSu4b9eCNYiWy8ayoFBTn8rqjW79ukTubmRe9jCarro1srjlQI2AGoCMvytMC9TzWGaExNDaF5xjSkbIOLPeg8SV2xm6LkWrGpdNIe7oihB+gYpXrt76gA+yCaaljXebV3rqsf9mdOLtyhYg3FXs4umoJej10ps5LQlIiFe19tnunfoWVEv62RSJWcwtm+tSLJKEJZA9dkYaL2kFvyGJkmn67Nh3fbJgJ7npoFuxOYD3UtjUE7SdMzZvsBdoAxlHHYuWRjNSZK0zuZv1c8UiAzBv3ZZlY5nnJmcExXFkpTQMOpkTjEgw6hRebQOFQ4z64FPi8SOvyTKec3hN8iZ8wbEfUZ4wk3cN2/2NSOka0Qg7esnfzew9Op0NtrNOGTsXtr6L/R2JUHNs46GaAD5Hbl93rPlaPzxzKeAlokzwxTY9nUUAXjGjMnktBEo07eJk2ud8TYTxvFWVSu1CeMnk6WXh7D73nsze4wEyyVfQ/V+TJU39iVQdKr70tXBFaSszoC7n85ln7LXg5qk3GK6X/AXESBdLCQlE4O+pO5yD3oH5MbvcDadJE/Hbt62TXyQIPYeUx8eIhWWZ7nF+L8Az1ASZ3Cc29e/LMb9gqvAwhfWRIsG8enY4q2nXbgtag9Oatcx+ScqgpzLykkRfFRS/4h9YOC2o/qwq812xgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "id": "toolu_01G8iAhz58hYQ9xybR3Xhm8q",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Nb ventes",
+        "Nb ventes N-1",
+        "Évolution volume %"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2023
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3605
+     },
+     "cache_creation_input_tokens": 3605,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 326,
+     "output_tokens_details": {
+      "thinking_tokens": 110
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "f69b4d869fc19a0fdf9f4b660580fa3542fd40e941bceb0f3259ea5236036041",
+   "latence_ms": 1567,
+   "reponse": {
+    "id": "msg_011ChbfXJ4dS1rwj9kFat5Zd",
+    "container": null,
+    "content": [
+     {
+      "text": "Le nombre de ventes a baissé de 19,8 % en 2023 par rapport à 2022 : 19 601 ventes contre 24 453 l'année précédente. Ce chiffre porte sur l'ensemble de l'Hérault, tous types de biens confondus (maisons et appartements).",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 454
+     },
+     "cache_creation_input_tokens": 454,
+     "cache_read_input_tokens": 3605,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 102,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

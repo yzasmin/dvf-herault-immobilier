@@ -119,6 +119,45 @@ ce qu'interdisent les conditions d'utilisation DVF suivies partout ailleurs ici.
 taille (le Parquet du fait pèse 2,4 Mo) : le `.pbip` contient la définition complète, sans donnée, et chacun
 reconstruit un `.pbix` en local par **Fichier > Enregistrer sous**.
 
+### Assistant conversationnel : interroger le modèle sémantique en langage naturel
+
+Le dossier `assistant/` répond en français à des questions comme « Comment a évolué le prix médian au m² des
+appartements à Béziers entre 2024 et 2025 ? », à partir du modèle sémantique et de lui seul.
+
+- **Claude ne peut citer que les mesures du modèle.** Le catalogue est lu dans `Mesures.tmdl` : les 20 mesures, leur
+  formule DAX et leur format deviennent la liste fermée de l'outil `interroger_modele` (schéma strict). Claude choisit
+  des mesures, des axes (année, mois, commune, type de bien), des filtres, un tri ; il n'écrit ni SQL ni DAX.
+- **Les chiffres sont ceux de Power BI.** `assistant/moteur.py` reproduit la sémantique des mesures (contexte de
+  filtre, REMOVEFILTERS des mesures N-1, RANKX dense, BLANK) sur les tables du modèle, en lecture seule. Les tests
+  recalculent chaque cellule des quatre requêtes de contrôle exécutées par Power BI Desktop (`results/powerbi/`) :
+  aucune différence au-delà de l'arrondi du flottant.
+- **Chaque réponse est vérifiable.** L'outil renvoie la requête DAX équivalente (`SUMMARIZECOLUMNS`, `TREATAS`,
+  `TOPN`), à coller dans la vue Requête DAX de Power BI Desktop.
+- **Garde-fous.** Une commune hors Hérault, une année future ou un type de bien absent est refusé par le moteur avec un
+  message explicite ; les fautes de frappe sont tolérées (« st jean de vedas », « SETE »). Hors périmètre (loyers,
+  logement social, prévisions, détail d'une vente), l'assistant le dit au lieu d'inventer.
+
+**Évaluation, 01/12/2026.** 26 questions (`assistant/questions.json`) : 20 questions chiffrées dont les valeurs
+attendues sont relevées dans les sorties de Power BI Desktop et du pipeline SQL, pas dans le moteur évalué, et
+6 questions hors périmètre qui doivent être refusées. Une réponse chiffrée est juste si toutes les valeurs attendues y
+figurent au format Power BI.
+
+| Modèle | Réponses chiffrées exactes | Refus corrects | Latence médiane | Coût par question |
+| --- | --- | --- | --- | --- |
+| Claude Opus 5.5 (effort medium) | 20/20 | 6/6 | 4,0 s | 0,027 $ |
+| Claude Haiku 5.5 (effort medium) | 19/20 | 6/6 | 3,4 s | 0,0007 $ |
+
+Le seul échec de Haiku est instructif : pour « l'évolution entre 2021 et 2025 », il a filtré sur les deux années à
+la fois, ce qui donne une médiane calculée sur 2021 et 2025 réunies (4,3 %), au lieu de filtrer sur 2025 et de lire
+« Évolution depuis 2021 % » (9,8 %). Il a lui-même signalé l'incohérence et refusé de donner un pourcentage, tout en
+citant les deux prix exacts. Piste retenue : préciser dans la description de l'outil qu'une évolution se lit sur la
+seule année d'arrivée. Haiku coûte 38 fois moins cher pour un résultat presque identique : c'est le modèle à retenir
+pour un usage en libre-service à grand volume, Opus pour les questions composées.
+
+Les réponses de Claude sont enregistrées dans `results/assistant/reponses/` avec l'empreinte de chaque requête :
+`uv run pytest` rejoue l'évaluation sans clé ni réseau et échoue si les instructions, le catalogue ou un résultat du
+moteur ont changé depuis l'enregistrement. Détail par question : `results/assistant/evaluation_<modèle>.json`.
+
 ## Reproduire depuis un clone vierge
 
 Pré-requis : [uv](https://docs.astral.sh/uv/) et Python 3.11 ou 3.12. Aucune clé ni aucun compte n'est nécessaire.
@@ -130,7 +169,7 @@ uv sync                                        # environnement (DuckDB, pandas, 
 uv run python scripts/telecharger.py           # 5 fichiers .csv.gz, environ 11 Mo, vers data/raw/
 uv run python scripts/pipeline.py              # nettoyage, modèle en étoile, results/ et app/data/ (environ 1 min 30)
 uv run python scripts/figures.py               # figures/*.png et teaser/figure-teaser.png
-uv run pytest -q                               # 6 tests : règles de regroupement et cohérence des sorties
+uv run pytest -q                               # 18 tests : regroupement, cohérence, concordance de l'assistant avec Power BI
 uv run python scripts/construire_notebook.py
 uv run jupyter nbconvert --to notebook --execute --inplace notebooks/analyse.ipynb
 uv run python scripts/exporter_html.py         # notebooks/analyse.html, avec la balise noindex
@@ -146,6 +185,16 @@ uv run python scripts/construire_pbip.py       # (re)génère powerbi/DVF-Heraul
 uv run python scripts/concordance.py           # compare les mesures DAX au SQL -> results/concordance_dax_powerbi.csv
 ```
 
+Assistant conversationnel (clé API Anthropic dans `ANTHROPIC_API_KEY`, ou dans un fichier `.env` ignoré par git) :
+
+```bash
+uv sync --group assistant
+uv run python -m assistant "Prix médian au m² des appartements à Sète en 2025 ?"   # réponse + requête DAX
+uv run python -m assistant                                   # conversation, ligne vide pour quitter
+uv run python -m assistant.evaluation --mode enregistre      # rejoue l'évaluation, sans clé
+ASSISTANT_MODELE=claude-haiku-5-5 uv run python -m assistant.evaluation --mode api   # nouvelle évaluation payante
+```
+
 Le poste de développement dispose de 8 Go de RAM dont souvent moins de 1 Go libre : DuckDB est limité à 600 Mo
 (`SET memory_limit='600MB'`), lit les `.csv.gz` sans les décompresser sur le disque, et le bootstrap est calculé par
 lots de 100 rééchantillons.
@@ -158,6 +207,7 @@ scripts/     telecharger.py, pipeline.py, figures.py, construire_notebook.py,
 sql/         01_brut.sql ... 05_indicateurs.sql (nettoyage, modèle en étoile, indicateurs)
 results/     tous les chiffres publiés (CSV et JSON) : c'est la source de la fiche et de ce README,
              dont powerbi/ (mesures évaluées par Power BI) et concordance_dax_powerbi.csv
+assistant/   assistant conversationnel : catalogue TMDL, moteur de mesures, boucle Claude, évaluation, questions.json
 app/         streamlit_app.py et app/data/*.csv (agrégats légers, environ 150 Ko)
 pages/       page d'accueil et page de la démo stlite publiées sur GitHub Pages
 powerbi/     DVF-Herault.pbip (projet Power BI : modèle TMDL + rapport), mesures.dax, MODELE.md,

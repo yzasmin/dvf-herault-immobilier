@@ -1,0 +1,113 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quel était le prix médian au m² des appartements à Lyon en 2024 ?",
+ "appels": [
+  {
+   "empreinte": "f78ebb12d935bedae388f626f2f8e3edf0a2df5121574e3c679f58c3723395b6",
+   "latence_ms": 2418,
+   "reponse": {
+    "id": "msg_011ChbfaR3uBBvSgNbBXJAgT",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSmAgKEAgUGAI4AUIIdGhpbmtpbmcSDENZDfzXqtZNaRhoExoMEKLcmCsYiUTsDZYjIjD48Nm70vbG3Zh8NmmEJJWipD4m49bELM6BDcRReXEm1c/nZYGyHixbiNgz4effdNEqtQcGBnYsFCOFVquQioOb9tJ5FRmkG04nzPxjLd3u7VHhtHZnYnzaSQZgzQg16nFOldekvS2r/CCoK1tqXvSRMXw3ydIOJdTeaOZRKKjIkXQghBDtl6pz9l344fwIqAFWRqQg+k2GKAz29kU5vk4ubDbJLdARL3KtHN1/aerndX4q4f7wrdcpcGtVMddMd1UkPdyUSgd5aNiQcctkIpuFBdoQMPjZO4TANL1vuDJ4Vl+/I/Ai+OO36B8vee6kj21zfLMTEIPd2M8cy3c8P0/Yk/jo/4s6aLA4HN92dlhiMZB89HN5FfIXDESCLAh2RO5HKRQNZd8nnNRwYeHIma7itavug/q1QPyeitzlT39RigyJDVLjV9WUvdnKhpgil2ggMCTkgpPw4XOklLlyuFprKRFGWuQy8OKMtSjo7fw1aDuP8QOfjlFzyXpZeX66og/4pH/7q5NIGDZkfxUPLh72yyXy6GX4l3Kg82GGxOqkzMKDpyQZvVtbMNvAzD2KgfDG8XyJDd86tTWRZoRh4C2Z+2aNlvsd387FJVzxdgjL/6ETD5D2J15uAlhMJVktqz4eMHiP96rjV0m7h185w3auR59kRSmjuVc1P8ytxWjG8CYwDoaJX6zt1DytRqyiPq6KKel8qJpJwC1VTJ+KG7m9atIu1MOTpn2G9K8DYdkYv1bKudKw0Cbs27WZJn+gLoy3kwycohrwlat6VQ56SYh3eihO7jgwxW2ysnN4UylwdHDSvd2qEiTieC+B2tdqHwpnLZhqFQKwanOeSguvfKiv4a29+xmxn2qSPuqucrzXLDFYK5gJsuebwSeZkDMCx7fnFTzi+L6Y/o++oNoU6xhib3tjj1w+zf9VcHV9Qc/rI/qwqWsXq3x/TW9tV9/b+rxyoMKdEeSfpQDHEa4ayK7MwIsyBcgAESXDfs964WtfMAQv7zGaZXGhGC+AslGnwgtK4vZ8lvim8hRIRrwjCucdOZKpB29wruJPN/O6ifi8GcXykCdI2M+xXJXt4/kk09mE75FoM5w27SUqITHXQnXNNwyqXZ3NiqL2gkKxUMeJaDbUovktgodovdoVRvGJ4OxAmlYi9YLa+f3VA9AZGeNzU3ShOaHmhm4lgBLMjVEsTCpLDjEAvS7rrK3K6+gp4SSJnmvRsP8LDtshtZNNYRUCpno37yaqAPYmPzu7aVAXoByOmE08m8WudbK2pQ5mceGH8ZrJ3hHm9Fh8e0SkZaZ5+lISv3o4scA2HFEq1XKBgSq6dpKPvOMQGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "id": "toolu_01XobVQpULS44EWqQRA1PHHh",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2024
+        ],
+        "mois": [],
+        "communes": [
+         "Lyon"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3598
+     },
+     "cache_creation_input_tokens": 3598,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 368,
+     "output_tokens_details": {
+      "thinking_tokens": 158
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "a6c6735ec574a8225540610d4f38663e94c732c77263d0618a056ddd18654783",
+   "latence_ms": 1700,
+   "reponse": {
+    "id": "msg_011ChbfabTDMfyZ8WzRGLDwN",
+    "container": null,
+    "content": [
+     {
+      "text": "Je ne peux pas répondre : Lyon n'est pas dans le modèle, qui ne couvre que les communes de l'Hérault ayant enregistré une vente de logement entre 2021 et 2025. Pour obtenir le prix médian au m² des appartements en 2024, il faut choisir une commune de l'Hérault.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 448
+     },
+     "cache_creation_input_tokens": 448,
+     "cache_read_input_tokens": 3598,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 113,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

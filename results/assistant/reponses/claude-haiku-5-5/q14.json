@@ -1,0 +1,105 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Donne-moi le premier et le troisième quartile du prix au m² en 2022.",
+ "appels": [
+  {
+   "empreinte": "108c4807236fcd808507928cd5a999b0d2f34e0349f2d6837e3bfbf2843740ae",
+   "latence_ms": 1940,
+   "reponse": {
+    "id": "msg_011ChbfYGiXzBW7xWBEyqYcR",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_011mm6BT4AV6ApMoHsr4A5UL",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² 1er quartile",
+        "Prix m² 3e quartile"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2022
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3598
+     },
+     "cache_creation_input_tokens": 3598,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 213,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "33a7bcf3daf501f14cbe30b460695cad9020eac7da03799ada5e1f73505424f4",
+   "latence_ms": 1964,
+   "reponse": {
+    "id": "msg_011ChbfYQikdWdqmJkYV1yFt",
+    "container": null,
+    "content": [
+     {
+      "text": "En 2022, le premier quartile du prix au m² est de 2 365 € et le troisième quartile est de 4 194 €. Ces valeurs portent sur l'ensemble des ventes de l'Hérault, toutes communes et tous types de biens confondus (maisons et appartements), pour l'année 2022.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 340
+     },
+     "cache_creation_input_tokens": 340,
+     "cache_read_input_tokens": 3598,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 106,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

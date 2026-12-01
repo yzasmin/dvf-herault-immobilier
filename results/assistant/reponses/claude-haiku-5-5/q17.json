@@ -1,0 +1,114 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quelles sont les trois communes où les appartements sont les plus chers au m² en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "e5277b9ca382b30350aa21a99ec5497555a7556474db243e44f5cfa6670d0a2c",
+   "latence_ms": 2386,
+   "reponse": {
+    "id": "msg_011ChbfZ6BJk2uya7gaEPoVW",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSoQcKEAgUGAI4AUIIdGhpbmtpbmcSDE7kcXeaVyW8A2eWPBoMwMKLaHhxbpZwXQHsIjBRSPE1nvta3QwuR7sl7NU+/4g+foxbEPn77CgdcU86akIIZSS/N40BGmGD/sWNmWkqvgYitM4RBFaYQ2NGderBWE0TfkfYcZlG1ZnUCULSXlFzBYnoPkjdJtjB62+GqqPoEbNrEbWrHzkI8mXL5qqNh1xGE4p0TqVwCtHSt4aEhMRl/O6YXWZk94HWjGCZVirwDgDn1CwfU4I9hzJUMaUiNP5cZHyYcIkqYAcWq3Er7pCS3VqjG85H92tTGdJPKOxNAEBijlcggzfpyB5TqtmmOd1exPrYUrWlR/AxX2tibRGsvOEUN5yrRCMD8Ffq5ESUkoQFXsaayrC6RhrEKXWsG4ma5c/WX+E74LR2TcDeUD6qWGq2i0uJJn56NJlBqI8/Q791pZuJRIjLMaWRwRVcmTnFwUhRPd0N6KxMj12X1O5CtzYvsLqXIguHST6jlKqsEJQyc6wv4E0Iv2uWxBr7HCkVVrs9F3He1aMLVr+S4LlzkxcE5lF3lziMPuhQjyHrhG80XKaZc0dIulOir6A4zVxMws3BbO/43vgF/6GJ6uyAovz4KwSUTaw381CudKuoT7MrMu5GxCEuPO5gYYCdYdKDg7VFeeU4t7VNr6oZHEcO7Xf5SYGBB1IW+VrF8LK5y6tpJiRO6wQeXUu5Q+3yBQhjJR2Dj9Y2TzY3IhVeek8GfGisrt+Z9jOFIbLVrYm0PPCM0RVjl2m6lsVu2qJqThj4WONCXONE2cNLBUb160/uIZn8p9FPgWe+63lu+4Gxi9rYxEcmgGtoqyAmguxYswfcHwNqCAsG93qcEThXykWuaR+/Hma7u//rGu0gkICREllpXOdKUd9d4A26TjgqLFifcNUlG4TOHcXdpkVCYKd7+/wW5wUZsU+9LpD5mkStM9XjMQsAEOZftJ6OrxHyHrIbc+b2He4SnWNq4byK+Z67ATpbYzrqapdQMjqqi8dQi/rFY5tu1M6Qz2BT3iSVWqcdv1tM9mfHYAG1emR381+8aMZWjVKdoirHs5A+oOZcW53igH4+x6zfV+R0OMSMl+wIIR0FKNDBAT2cKU8f4q/BhhZLbsJM/dfhWDnDwxtBJcCOfr3MEYnZHvF8nS4NNSfa0RvH9ZFlPEY3B3oWmwpr8JIV1GXir9vfigwMJTfo/RL0FkBDHqbx3MXdiNn7lhgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "id": "toolu_01U8xu6AShiZDi7eTXo6siKH",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian publiable",
+        "Nb ventes"
+       ],
+       "axes": [
+        "commune"
+       ],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "Prix m² médian publiable",
+        "ordre": "desc"
+       },
+       "limite": 3
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3603
+     },
+     "cache_creation_input_tokens": 3603,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 343,
+     "output_tokens_details": {
+      "thinking_tokens": 115
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "d3cc40d719e56655b92e03356e03622a98f8b57cb57aa3d6f8f95401bc6d9fc8",
+   "latence_ms": 1816,
+   "reponse": {
+    "id": "msg_011ChbfZGrWLg1peMr4eUdbn",
+    "container": null,
+    "content": [
+     {
+      "text": "Les trois communes où les appartements sont les plus chers au m² en 2025 sont La Grande-Motte (5 232 €), Palavas-les-Flots (4 895 €) et Lattes (4 658 €), en prix médian au m² publiable. Les chiffres portent sur les appartements vendus en 2025 uniquement, toutes périodes de l'année confondues.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 587
+     },
+     "cache_creation_input_tokens": 587,
+     "cache_read_input_tokens": 3603,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 127,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Prix médian au m² des maisons à St Jean de Vedas en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "38c96f8b189530f872b5aeae96743bdd60d308651fd2307c7d75bd5191681918",
+   "latence_ms": 1976,
+   "reponse": {
+    "id": "msg_011ChbfZun29BT6fP14vTRT4",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01N6KzFHWYfGbpmAqF6TqtSU",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian",
+        "Nb ventes",
+        "Prix m² médian publiable"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Saint-Jean-de-Védas"
+        ],
+        "types_bien": [
+         "Maison"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3599
+     },
+     "cache_creation_input_tokens": 3599,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 237,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "e21eec9206bec161f1295d7a90ba549d564ccffe9a002dd2dfb1c534f9d6f257",
+   "latence_ms": 1465,
+   "reponse": {
+    "id": "msg_011Chbfa4RQvm89LG56jvbBn",
+    "container": null,
+    "content": [
+     {
+      "text": "Le prix médian au m² des maisons à Saint-Jean-de-Védas en 2025 est de 4 056 €, calculé sur 77 ventes (commune, type de bien et année 2025 filtrés, tous mois confondus).",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 409
+     },
+     "cache_creation_input_tokens": 409,
+     "cache_read_input_tokens": 3599,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 81,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

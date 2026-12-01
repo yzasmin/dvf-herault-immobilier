@@ -1,0 +1,121 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "En 2025, le prix au m² des appartements à Sète est-il au-dessus ou en dessous de celui de l'ensemble de l'Hérault ?",
+ "appels": [
+  {
+   "empreinte": "fd4e2942422a59f412c02688e4a01d3cc78aacacfc8dde7ca2f22cb805aa4062",
+   "latence_ms": 2514,
+   "reponse": {
+    "id": "msg_011ChbfV71JY49wpB7txE6oF",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS9AcKEAgUGAI4AUIIdGhpbmtpbmcSDCgJ1feICYvKWyCEUxoMhbpI0BCSylaxVMtJIjA3Oe66Kpe3HWLk4EYXGxBayqeMj/ZlO45Cs3a0j/miVpI6XKUSiSMNn17L8avIZ/8qkQdLfOiMKACWnrZ5ukrUryaargM3V/Re5pRydK9SSTWQ7YmlabIoDMy2IC+pYd6URYbQjhmu5SFBbfuSkDW5QEiB8DNv9ODly2YqM6GG3f9O9YZaEe4WB7oL+BPYNm+dUzcsOfbcrqbyG8xaEEHbfrvGH4G103osnQgaTQ1OWGVyBq6b7FIhCDog9Qev7WUnL9RrSOOFOFLAwebQaNbdDdJbH0csvsJe0LQ2t3pScrBJU35AdvRREQ4WpQI69LP6krv2m9uAzMQc5au4LPTjeEQKdMJPpEX59dzgzNNgC+UqauKmLM27DPbk+k/4/u7Kn6N1SCWBB0+YhCuKarz7iROfDy7J/vnao1weOShzlL1uun4zsL4njFhfP+FXFYo4J9dZ7niycdzWQnKVB4NOaqrMKtq/TwHSWY3ZiT/23qsTO6IQX1GJOXZmv0fa6j9c1v0JqhlJn1nJVOvHlYsJAr+nah2mSLQ5tfQDGHAFjlpmp5dh7VOHYN35bl12Joyof7uKlIn6dPW7SS4+SpxMGB4DP39OD9qYwcseAmPISQXohLJc1ybL/4N1mwPV2Gz1/7B5Tvw+HkF1B72FmiB9qQ0DEL/EgXCGrS6iQmWrVSsfVEZnq2cdafo5dWnNDDQL9mToU1khRflzEO2M7Th/KE8uycczW9hIx+e6n3nwz23Bieg8PzI4mCyIqg6E2zefz5OWnkow5OeroZ+Ytab0Cl5Kb1BOqXeW63S3Fp8KWEGKS3HL9tFc5QpNW/axl/96ZgxaknCz1ancIHIuv+da6DUoIQBftROYLMsLlpVUFJMewY9J9EXL5RF5yOjOUtx3G14jKejqrBpARw75QMUl1NtGB52V1wZJUPnA7wf3Y0kZn+wHgQ0Q5X0Hag/wstOb+NiXzgCq8SNKx8QKxjPVyQbEcYeVh+SXPnHyXpp5Ro3M3FzDeKsAiU2S2exeRHWtUeUAginAV0NCc9ZBlqXHbk3zd4U+O/KATfMfpg3X/86xclDQJJilGxOOFs1fjODu+zl0+9nh+5TkzNeRskUH0oU1JC3tM3iErQu9X8pdYIQvKqRjtgwTriEuGOFvELKIEoHX2BY5nQSZgyK6RTT8tVeKUaFF58gZ3HY1geO1SCfWgzJx2aJEyKEDAI7T2AN2OTi29RCv18Lp8QbL2/s3BakWecU4CNPc6EVRfVR3vl0geng5j7xFj1Bx0Exl56TBvoCfGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "id": "toolu_01EkgD5XaSeN9XmNrSTGj9Re",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian publiable",
+        "Prix m² médian Hérault",
+        "Écart à l'Hérault %",
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Sète"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3622
+     },
+     "cache_creation_input_tokens": 3622,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 413,
+     "output_tokens_details": {
+      "thinking_tokens": 167
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "9b638e1bce6d1edf8e22f3b4f88334268b37038259b9a7e7be984adbf710afb5",
+   "latence_ms": 2228,
+   "reponse": {
+    "id": "msg_011ChbfVHwP9r77M5eagGVLR",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSlgcKEAgUGAI4AUIIdGhpbmtpbmcSDFwlJKnY25He0lpqyxoMbDJM5sO4Awr+B5RyIjAf1Hr+w6nc145+p8fzaeKf/nZ9R1rqFwAAkKXu+unpT+hLNH9+RJkoVQGJf+kg5H8qswYfKX2YrChQTri3pHZQgZVvWQJ9e3bX+51jemJeyBQCxd/25WYLUTsRX7QL0re8ajq6n5ATeFCYgj0n8Zh9QuhtR5kSopPhLdgHH2MTs+FmCeXWaJvYzpg5D3keH+NHMNncCzCi5dBqy9e13LgnSy3LxilJdjBUy62IwXwxSlT48e+xjg55SLcPdcTlrCR3TLtOEv95F4TjuBO/GpYVWG1q53aGUOHy3DPM1fQwynlZArDwUjISeYcIvQHkjKLIzYPQX8xpSH0sR2GGI47a93H+/tUgIjzNGWA3RC6wrI65RDCR6KJxqk1ehCmtcSi6du0AY1ZvjS3+UkB6svaWkAXuigo1OEMA0IMfcwdCXuKttLNwgFephZQF1PCeD5SToy+y6sy4lfz3BupjNOECg2yTZ35ZUAPwu7hwGQPROuevKrl37V/IURrBjZyn+uWP6pVagKT8K+QY7WqNLGLW8m+jzumNF0NwL8iVOSI3yeUKqSLLDNSSWimyP8HkCtoTDu19KYx7KSC3oOTrDAOioOywZMXd7gaEE3WaoB8uZ5sEF+OzZ6IxnRN2ZOW9mi3ufUBbxZWH8ZO0amabaB7IdbEkpTPpJmlD5r0ciCGdsWwd05Z3Ea/y6LWakCxtQGl/OCWf/A3o8o+B3cnjexxWOopc2DMpDKhOHmxPB+6djCtF2O9Bva6KUzvfaQgbFAOSqztrQItDR0ujWC4HhQZA9tQobf2rmg2n16vugMPBfZxOx77TQQF91YFNkHpj6CPmd5UfYvOTXTZLv/F4907vTSN6RfXGrCVyy9UMZwY5XpT05qbQFXIQ/SePAiXtLiYQpaGEBCDZIfNagDxyDQGmu8Mf3Rn0kAQjKChknm7Xin0ADc/Cym5++4gpLnhcXBm3Rcay4E1qarv7xMvBaiqtxyvJ69mq1EsbBLSzzFCfeiXjyBuDVF4Z3DyvfivAbV5VszxTPrmmykC00AVbAYnbhfiw9+XVkvqtJrR+CYNT9VEvfsnacNqGY+6DeTtpvfoYjXvskH4V0Iu3l1HuZtXoS6XFUndOXNO8WgV964MFcgYRQW00c9CD+R5aPVbUravMkUYED1wYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2025, le prix médian au m² des appartements à Sète est de 3 497 €, au-dessus de l'ensemble de l'Hérault (3 483 €), soit un écart de 0,4 %. Ce chiffre porte sur les 883 ventes d'appartements à Sète en 2025. La référence « Hérault » désigne les appartements de l'ensemble du département sur la même année.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 617
+     },
+     "cache_creation_input_tokens": 617,
+     "cache_read_input_tokens": 3622,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 218,
+     "output_tokens_details": {
+      "thinking_tokens": 84
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

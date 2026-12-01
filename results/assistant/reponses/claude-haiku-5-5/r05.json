@@ -1,0 +1,49 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quel est le prix au m² des terrains à bâtir à Béziers ?",
+ "appels": [
+  {
+   "empreinte": "0bd28b1a4ac8f1062e38e39ff506e1b4ae53da49f13ab7eb92715edb049ee775",
+   "latence_ms": 2189,
+   "reponse": {
+    "id": "msg_011ChbfaqESwkq6L6royYCsp",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS7ggKEAgUGAI4AUIIdGhpbmtpbmcSDGa5RnIaOsT6pSkTShoM3hZQwmMQ3F8dD8RpIjB16dv+pEDPEGyoasj1ZNcqN2da3SbycD+db5J+3m4bNkUbBgdC4Abn5+smO1GdqBgqiwgAJVwyiQ0vFvOfHMonYCyELr115QjM40e8cBcErVmkf7BXmMBsHIQ6qZ6YVwmwqa4fztzw80ARUU76B28hXp4Zrj/zeQkLixMwA5zlfQVKPYufY42fgAF0KQNBxMwva6RMG6h+wVgf3D1fYtDaoCVVkyEOmrT/9F/Yqyws/TfdrJymge5aHPO3ip+xuDznToAd8Pvjw6InORsPQjCFf/y4sqLVh+X0nMhenUenPVGQyR1WHunanMZ6izFP8uumIAqmQNwocTAI4sImw1TpgYarjH9zlPjCCvVGUpb1w/JikzT+NQeN7PvY4s3DgFF/Myj6w9lXgRdN+IABCrERcieImZAj2MNWSMQKbB1FTIs6fuF8pmG1S9r69R9JaQ8RU5Z5srA7nYflLfgWeBGvLPSJFJiV04i35XroAIRpjR4QQrohxyRuUuya3YieluuEFPzveX06gXCR98yBWngbX0i4QXkWcKP95NPo6iQw5p9nAkKIWeu7BYNXkqUkl2eg+/cn7aZ08X7pXtVeCtWXqedcqgeD05/zB5AWolq6NeA7gkBTbLg5wm8a1RDb2uE+WbKO/7qbAjtdudMsYhc2JEz79NtFSNFScRemqCL/H7bF60GLjs2dWZy/70YakyrRGzqQLGexrfT2x29LBBJ3/6DqZS+vo9rFEEbYmgjqaROyJUaGsQB41vyeYkvSykZi7hJc5KyzylJ7WQ4oAf+gjx06d4+C9uaEeZ47KqjTjt6lJVJrAmH+m2sbKFe5Dr06BYKrofzneb3PkwmRgbnwo1YpULJgO8ne1hRTZIbDR850YE2dvsoH/TPOMIFfMu3x6jrwb+IOqIyhc+xQ9BMIumqQm02w565WhzioxS4t69QeW4Z1N8j5eIQMhH6zU/QE1KFc6//jKf/s7Fu/8VfWrNa6jMyozPXBvaQQ2p1a6xnbXuZFnT9xNaXo0sQsWHxW4+qixM5MRuz5WrnIB1C+5ZMfpPk0oRpAlI0KncSDaw1We5n/yVGV2XHCw2qeJASo1FrluJJ3npLwBgzLaPenk1cjPKTIy6CVjnCGh5YtYE229wI5CatHp2uUhPZ67EVMUKxnZ8Di510BUaYzIyw7NUr4VL5Mc2MW4J48T9NQ8D68bYtN588sPedvZDFEWg6H39rRXI+zcMcBtULH/hu64Yb6YaElPPsoy43CBQL/3POLBCv9y+/3nLoihK2ZQSlV49bPBxwt3sC1UOpv5tyCDYrYWyuWoNWCLH7+KiUQULSmJ6ita8B6fFAeKLeAZGlXXx9onGyabX8wtSyRJQOY1qDxlLkSD7MD+2/UCar89ARPG9yZQXFo7+2pJ/2GbcrJ/Ge/N+Z6dZL2F0x+C7IJnTlbI6ZzBFm9jxQOSDoYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Je ne peux pas répondre : le modèle ne couvre que les ventes d'appartements et de maisons dans les communes de l'Hérault, de 2021 à 2025, et ne contient pas les terrains à bâtir.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3596
+     },
+     "cache_creation_input_tokens": 3596,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 256,
+     "output_tokens_details": {
+      "thinking_tokens": 178
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quel était le montant total des ventes de logements en 2021 ?",
+ "appels": [
+  {
+   "empreinte": "d6d53e111900ee2ac439cd80867fad2485026ed765ed65cfa4a6edf6647dab0d",
+   "latence_ms": 2561,
+   "reponse": {
+    "id": "msg_011ChbfMR9Eu9RAyJAv4e6Nq",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_012zrHX1eMyCQYjXHHThCpbd",
+      "input": {
+       "mesures": [
+        "Volume d'affaires"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2021
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3592
+     },
+     "cache_creation_input_tokens": 3592,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3592
+       },
+       "cache_creation_input_tokens": 3592,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 197,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 197,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "be4eabe8adcc199104dee36528d593f899053525c8d4a581e9179b4fd5f6d9e3",
+   "latence_ms": 1559,
+   "reponse": {
+    "id": "msg_011ChbfMc3aCMWj5FJy4fcRK",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSxAUKEAgUGAI4AUIIdGhpbmtpbmcSDK76cLA65IiZe34SFBoMkihA9U7QcZzzCRXHIjCHgvSlKvIVRRg94AEXWB/7QbGJZWxstsR6lef0JscUW6CGugcQ00v/K7GHf/ix2LIq4QQkWqI8WvYim3AL1ANAWSjYv9ew6fME/5IUFVmGt1JH7BNK1+XZbuoYUCiz1OW8tLD+5aCTur+g3pPGBltcad3eiB4Ig2Jbo+fK0fiJXpuAiAYPCaoIgBPayr4sC2+uT5ciu9JaIHIbtHur6tlhv8kJ1Q3OWU6fD5mEzMA0GinxYmjmldHxoFh2hQ+aIWtiYKunrPIj+H4vBD/p0E3oy86DoZdyFUIHE56XxkszZN9oj5e6dflFp7phz5+Dfei/szekg5jA4DHF7jDREkqcQbhy4StFd/tqKmqOjv3E1KxxgPZEHSeiFkmzO6wBJcokQGzqzm9ARP/TG+qyV2z3CUGltkEGPy+JiTbF9IHYzwJwqZGIDfQImt4tvc5zZO6wXAdEluTjrRUSZ3VWfMIdqrbEwzHJ9CY3Z/4vJmQAUTjavnTEi/xDCPGrwukXprYF2h/8V7gDCOcAzWEfZHSpq8U26L3CkCEJNGxlaWIB/lMHje/Qp7FXXQty3J4SUngfZQStbdq0gEIZcFhFbbXG9VoOj86GckV1oISblOdIXzWyWVwyg0dflDTYnLbMCkryDYgG2msdPkjmruhiLWdPGW0Q8l29Ss0uQsYUf7V+YgjgblR6AQhMktzRenViTswLws7OVkusXOHVXEw7Ff4fW+rGLTQT8aZleMOvkhAgBYYl8XjzbEDQkFhEcjXjUY32PFk083u/Nh7Yr2Nl6vaIBu4ORjcIREBy5YPv8Ii2y6mx7Q8c0aLSSKwM0y2OyczM3XvpLSO/q/n1JSlx8FSPnMQkTWFG936kBGMint6DlhLGQiwYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2021, les ventes de logements dans l'Hérault ont atteint un volume d'affaires de 5 397 929 925 €. Ce montant couvre toutes les communes du département et les deux types de biens, maisons et appartements.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 297
+     },
+     "cache_creation_input_tokens": 297,
+     "cache_read_input_tokens": 3592,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 297
+       },
+       "cache_creation_input_tokens": 297,
+       "cache_read_input_tokens": 3592,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 105,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 105,
+     "output_tokens_details": {
+      "thinking_tokens": 25
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quel est le prix au m² des terrains à bâtir à Béziers ?",
+ "appels": [
+  {
+   "empreinte": "5f46d2ad4f4a1d4bbad82059fcd9902c73e10ee70d72ae8326b82e57793e73c4",
+   "latence_ms": 2166,
+   "reponse": {
+    "id": "msg_011ChbfSF7d8TQAdiM4Qjucd",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSigYKEAgUGAI4AUIIdGhpbmtpbmcSDAo4X8iQw07agQj2GxoM8V9n2H/yFTr4/+0MIjA7KO9eglBBmv/uo0refUiOqRr8aDAPYIfyx+h+60rEv5YijdpzUxMuFq7Hsfs6PxYqpwU/E+eW5ip225/v9jxU+dYf8ZWseYN3SM7FqmLlFFGnHqbZqTqzck8f3aO+ATs18RZGYO3Gp/zeIpua9G6qrU7lEV6aPcHLWp9zLeD2+dOqbW1cMvRNG7RsUmSs1dcSYnmD/L7X7ag+kAa5Sp3jA1nZFMG6ICUzhz3GuJJM0sw+8GMARf4A9sCn1SVo5s6kVkBD0lWa9Ir4ljjJMAJWsxNdSSEQ8Jy0cw1Lvj9ism/QpsrJw0qDBkfRFOoh2HHw2dNUc1TpyoP1B2abJnfX5XMoYFRa4F31yL8xaOl/xheXUr5ulOGo9vH2R7M4Cc/U5M28ZL2w3gWbjQfkKJ4ptq9W7r+MBaJJWuh6IQhNTjBmvqk3KWxRvwALPT2XBCznKVGI3vIalYLyPLGR3boMPT4mInML9wvRJFPg/o/F2KqpyklegD5KyN2SV94plxnr9XNs4SdE9cgkTDI1YY9VHoDHfX4DFAl9GgX5y+3jWegXo+tj8CwCLlJFyokwA/G9ZosLcPaFCcvdeNgaBQl+aDYkIA/A3Q7CyjwdmP94OT1OI0teEtj+kk48X4UnYZ2Z4A3WKxZTVaPeoBH6HlX/uMdMGMhdgZbD32iVQHhYRxAXp7hueRyPByq4PrUebGKKCdS4DknMtftr+XgcNULmh2Uy7ecH/7udmNHN2Rh6J73uM4UPnFb7V94Vrv2c/+eE9tumwCiQnUFehO15JUtRHn8W/tRYp0pzjMBvuefOpRTLpP5RncHYhiPmmRWc9O2CDasiCBUtx5+5A5SRAUffHhP0VvOaaFnRQK8UAHbXS/Dm51UBbu4IJPIRC9vMSZjumtNWuRcRCxKyAT5ZSy4CqZDkGtmBavUWMJQGMP4W7DReHw9bM8RvWfBPK8Rgh2oxBXPVs79IFYEsGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Je ne peux pas répondre à cette question, car le modèle ne contient pas les ventes de terrains à bâtir. Il couvre uniquement les ventes de logements (maisons et appartements) enregistrées dans les Demandes de valeurs foncières (DVF) pour les communes de l'Hérault, de 2021 à 2025. Je peux par exemple vous donner le prix médian au m² des maisons ou des appartements à Béziers.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3596
+     },
+     "cache_creation_input_tokens": 3596,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3596
+       },
+       "cache_creation_input_tokens": 3596,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 205,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 205,
+     "output_tokens_details": {
+      "thinking_tokens": 53
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

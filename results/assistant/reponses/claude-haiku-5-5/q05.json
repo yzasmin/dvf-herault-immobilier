@@ -1,0 +1,115 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quel rang occupe Montpellier parmi les communes où les appartements sont les plus chers au m² en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "4894f36e2aa6bf46011190c0a60af932f784e3893611552a201827133702d5e6",
+   "latence_ms": 3535,
+   "reponse": {
+    "id": "msg_011ChbfVTJSpkEdxPxNRTVoj",
+    "container": null,
+    "content": [
+     {
+      "signature": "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",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "id": "toolu_01Tp4o9jc1P4fs1UAZG5ZgM2",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Rang prix commune",
+        "Prix m² médian publiable",
+        "Nb ventes"
+       ],
+       "axes": [
+        "commune"
+       ],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "Prix m² médian publiable",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3611
+     },
+     "cache_creation_input_tokens": 3611,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 581,
+     "output_tokens_details": {
+      "thinking_tokens": 344
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "886ca1adc1b4384e900f7232e1a5aa89da674df5f8524fa73e816201bd76624e",
+   "latence_ms": 1735,
+   "reponse": {
+    "id": "msg_011ChbfVifRJdfNCzFwRoND4",
+    "container": null,
+    "content": [
+     {
+      "text": "Montpellier occupe le 17e rang des communes de l'Hérault où le prix médian au m² des appartements est le plus élevé en 2025, avec 3 425 € (3 976 ventes). Le classement porte sur les communes ayant au moins 30 ventes d'appartements en 2025, et le rang est attribué parmi les 25 communes publiables.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3011
+     },
+     "cache_creation_input_tokens": 3011,
+     "cache_read_input_tokens": 3611,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 122,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

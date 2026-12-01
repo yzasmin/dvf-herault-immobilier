@@ -1,0 +1,104 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quel était le montant total des ventes de logements en 2021 ?",
+ "appels": [
+  {
+   "empreinte": "cf269ad34a55e41acf07ac20379b269ea0cd6f3d64be8afe19408e7c36372f94",
+   "latence_ms": 1793,
+   "reponse": {
+    "id": "msg_011ChbfW6JfnUve9EbsMKt9x",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01GJrN6P3xec6mgcuXgyYB6q",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Volume d'affaires"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2021
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3592
+     },
+     "cache_creation_input_tokens": 3592,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 197,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "87d9bc066d63340035e8cddd23ab6481caeb2347c4a7e85b7a694ac8a43e4b7c",
+   "latence_ms": 1592,
+   "reponse": {
+    "id": "msg_011ChbfWE9hop4kX8Yjf5Dvh",
+    "container": null,
+    "content": [
+     {
+      "text": "Le montant total des ventes de logements en 2021 s'élève à 5 397 929 925 €. Ce chiffre couvre l'ensemble des communes de l'Hérault et les maisons comme les appartements, sur l'année 2021.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 297
+     },
+     "cache_creation_input_tokens": 297,
+     "cache_read_input_tokens": 3592,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 82,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

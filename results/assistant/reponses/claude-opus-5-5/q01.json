@@ -1,0 +1,137 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Combien de logements ont été vendus dans l'Hérault en 2023 ?",
+ "appels": [
+  {
+   "empreinte": "fd907784eb368b643a1601bf968751e92b6f30318346d4b498b873a7fd33bdff",
+   "latence_ms": 3780,
+   "reponse": {
+    "id": "msg_011ChbfJtBMLBYAwvDbxo7fL",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01LuqFyLdkFW5uXXVnhJo4kK",
+      "input": {
+       "mesures": [
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2023
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3597
+     },
+     "cache_creation_input_tokens": 3597,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3597
+       },
+       "cache_creation_input_tokens": 3597,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 195,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 195,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "0ac07f0b2264fee1d07a138a382f2453324cb61ae703ff1703d9f09f059102bb",
+   "latence_ms": 1854,
+   "reponse": {
+    "id": "msg_011ChbfKSXXJpfCwFgntyxzm",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSxwUKEAgUGAI4AUIIdGhpbmtpbmcSDE5VIozdhCeUSR8VrhoMYYgKVdOM1lejbvdiIjBrQ7KHX5Xdc95DSNZMtXtsJwfm4iglh0DBXp/N93lZh2COx2k3asoZZwWs2T/unlEq5AQY/H+ebOpB1vZoHVlVQ19kY/Bhg/Qt1dmj780UKg4SNDjP1kKhvhHH2waFtCnCy5395KbXhkP/oPTDcXlzB3FNme1y9ISdCgK9DHF3E43KYu86OVIC5uHyKnqy43v6BBFRACQGeUVGGEgiibUmLTHqcIKdTDJfRPgeI6z0G4cDi4yzTHz0yIxjrxgIfxow0OQW/EB2OozFTXgyn0myZubZqoTB307kx46lVr8nzIvC1Y8bY29plF/FtaDZIkVk8jzZhzVIP24ahWOSc5AZlHwfu0pBNl2BmYpeU4qPr+qErn7DgDrG8WQAJH8ftfH34snp0fuxTkbhkcakKgRsVT7AplMuTC+vXqGpa4ZGRap4VUdD6mw/3RzPXwKSxB28dNdvZVN7R1XkIkcC+j9vP/kODUD0L16HiDQtEtL0Ug0zZt1CvizJgIErzPdaqK9QqqVRMo9PHuIORLYFQSKzrwEbeVq63UbtYtoeNdJ7sw5xpVMT4Hqp7mFUmXPFj80rPe4iYDbUX+uRUdebkEnPm+mHvqoggV7q8N1Ob3UMyUjvQoWKAPMkee9wA99rGxfO128bh/tapfirKxcYOg3BKXgG93mLPC0iWOkGjiTvdr0yC5i8Fx9f312D902uZLVoYYVNLmKeK11r7Etv+spN39O6tZUJuzH55eFCZtQZwuoSIE9YMLYufmhX8urX47i8EWmSYVhXXcu9BIROyDfjE0ZP+8QsF45m0Duux/s1vFcrBnYpicxIvC3RcuhHISUjpvFGZznBnF8YizXJCUxxik/egSwlpvNZd1/hO/LXh9mVQ2UzvIMYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2023, **19 601** logements ont été vendus dans l'Hérault, d'après les DVF. Ce chiffre couvre toutes les communes du département et les deux types de biens réunis (maisons et appartements).",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 287
+     },
+     "cache_creation_input_tokens": 287,
+     "cache_read_input_tokens": 3597,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 287
+       },
+       "cache_creation_input_tokens": 287,
+       "cache_read_input_tokens": 3597,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 104,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 104,
+     "output_tokens_details": {
+      "thinking_tokens": 29
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

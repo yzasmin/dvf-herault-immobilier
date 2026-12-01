@@ -1,0 +1,137 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quel est le prix médian au m² d'un appartement à Montpellier en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "9eb40e5e9bdb15ec02e84b596258eab23b20869ca1f2c3a4e5ff46ec008b9cc7",
+   "latence_ms": 1952,
+   "reponse": {
+    "id": "msg_011ChbfKaW1QZ77VzZQcCxFf",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_012t67ny7Za2fjR4Ppskg6mG",
+      "input": {
+       "mesures": [
+        "Prix m² médian publiable",
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Montpellier"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3601
+     },
+     "cache_creation_input_tokens": 3601,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3601
+       },
+       "cache_creation_input_tokens": 3601,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 221,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 221,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "fd5d3849e32c5b43f99b33770dbe570f77bd9baea55d3ac2f1514b34dbed7620",
+   "latence_ms": 1421,
+   "reponse": {
+    "id": "msg_011ChbfKj5C1VN5Rum7tNM9Y",
+    "container": null,
+    "content": [
+     {
+      "text": "À Montpellier, en 2025, le prix médian d'un appartement est de **3 425 € le m²**. Ce chiffre repose sur 3 976 ventes d'appartements enregistrées dans les DVF cette année-là.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 357
+     },
+     "cache_creation_input_tokens": 357,
+     "cache_read_input_tokens": 3601,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 357
+       },
+       "cache_creation_input_tokens": 357,
+       "cache_read_input_tokens": 3601,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 79,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 79,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

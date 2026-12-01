@@ -1,0 +1,113 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quel mois de 2024 a compté le plus de ventes d'appartements, et combien ?",
+ "appels": [
+  {
+   "empreinte": "df26d6ff4eb0089c9b41ab932eefb3d169911ab3816c90696ded0b061120451f",
+   "latence_ms": 2161,
+   "reponse": {
+    "id": "msg_011ChbfYobfktQsDZmQXcCUD",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSnwYKEAgUGAI4AUIIdGhpbmtpbmcSDGe0A/e1zseRdZrD8xoMoiveqlX4207hpsYbIjDjn102Sr+Of6iVCv/n8ijJ3OgtDeaY82f3Q6B6OlGZRtgX8Apop2EqbIWa2+3zg1sqvAXQ6JXhTGmZbzCZfEM+1ZHOz5+oleJX8nXinvWm194GgZUzgnUklYY8Kk0ne4DYJpdg7Voqxhzl1g/qjpDm3VjywWZoHq1ri4BXD13m5QQKrdMMgjxUkWAD14mL2bZRLUMfusdiEBczglGBN8+FQbhYsVgbCSbrrzdcmSL3lO8/ozIvus25ZrEzLLC8jaVlwg+sHXgtuRvc/dp2k72LvoDqrRoHEU9NQllalq6/tP28jw73hzMvttOssVVUcgY3G1k0v7GvApQTDvBTrO6ImnRTcUjgFQQwtIEKOAqzxP4lbxYMqNQmX5Nx2GW5ApwvtZyIpzEU8e1QeQCKiyaKhWnwQSY3dF8xxlsrM4NQM0NqVjsgX2QnQEDWPQ+1i/pt/VBsS/1LZuhyFsuv6yGJPXxHSKwHxH6SPhDDUj2BE9+q3tiTBtw7LoKn8u7osNriclJUb0ImbqGIYjhkEVG4jIWWTUM1jtWEDNCdNNpfmFaSorYg0Lwg6eZQMHlm6IABbvnkTGH4nLtC+hNjdoWn2Ec5qFwBGbgdtQK4fZi8aDLNRJG7jTMJhthFGgjvPouL9/jARLr7V0DuFvRfC6VZQ3sfaX0P7A8KLsXn6CvswlO8zI96CzRh623jOYHAkXK4l5puYw1bfwGdqYGP+HNH0SOqDJPw5VtVtu/dViJvHDjei+ZWPF+uWfAEHy7NMINbrYLeHMG7SEYnR8bnKcrnnlLNvGk2bndCGrOdCWqW7Ry0y7AnH3v2aiU8EsGpTcK+yRpQam7Z8EpI/G7QDrgyAILcjkFNd4yLYWUynQ4nax/gFpDNWw5zhYe4yVILor8Ty5WoiZuIDEgdQaWJyDHXaNE3ypFhtXWGv6Ep7OJdP5k+FVZfIEZgiacQD2yb2k3NUxNdGnQtdlOkEl/kVtBV6H1ucknNQ5gxaHHFCjBmGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "id": "toolu_01M4AjXTGi33hCYnFKavdE9X",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Nb ventes"
+       ],
+       "axes": [
+        "mois"
+       ],
+       "filtres": {
+        "annees": [
+         2024
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "Nb ventes",
+        "ordre": "desc"
+       },
+       "limite": 1
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3601
+     },
+     "cache_creation_input_tokens": 3601,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 288,
+     "output_tokens_details": {
+      "thinking_tokens": 76
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "5a9e7e62903099d91804dcda3e967671c6c99af8d553ef1b1110e47a14569dbe",
+   "latence_ms": 1719,
+   "reponse": {
+    "id": "msg_011ChbfYxrXR4vKYhXkkGSSW",
+    "container": null,
+    "content": [
+     {
+      "text": "En 2024, c'est le mois de décembre qui a compté le plus de ventes d'appartements, avec 1 014 ventes. Ce chiffre porte sur l'ensemble des communes de l'Hérault, uniquement sur l'année 2024 et pour les appartements.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 394
+     },
+     "cache_creation_input_tokens": 394,
+     "cache_read_input_tokens": 3601,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 95,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Prix médian au m² des maisons à St Jean de Vedas en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "2e6b351850dc8844357c54668647b5a46ecd45ab01dd1163a228d3f065ada43a",
+   "latence_ms": 2650,
+   "reponse": {
+    "id": "msg_011ChbfR8wmf6Gg2uW3cC33m",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSlwYKEAgUGAI4AUIIdGhpbmtpbmcSDH2JHMu97tVRCMK6lBoMzw/xLHSPqoSSYtqCIjCDOAVEUj2xWxhxSDTI8JFgwYMeR5atcec1XnMzPdDofEYNJt32zoOcPvHRMnXpk7cqtAVpisOY7X9tz0Za1iDZgK05P93SIBQ3Sl/48sROnUs8hpZqxu30HkZ2sRzCeHSEZLcBotUZ9y+GfJ3XHb1KVx7yGgSQ+llbkT9LmFapsqESETcwqCwNRpAE4gJ12hvVqCPZBqSjAm9IrdaIuwcT77tG5K84w4I5lpIP1N7j1+ydd57eZNGxjnpOo+aszCmsMZkHRq+4oaS48GnCInTr36B7S9yE9Ug+KdBxDeFP3EVyMV+igIqdurUO3aAXztwTgqh+qF8AmH9SvfAdtnE4APmMfG76CCqiRD72E5QUq9LYFCkSoLZ++rD1HqnlaOQMEYr/qiTWnQ/b3eHPAIFPQVBlCgxymFCb3t0cPdsQ2FTh+2LXIQeo708T+scCe+1s3yBDNaxL7lyWnBOCd/R1dEEfuao0T0e3ckDHf2iAc2zPrGXuYKRkhbeXfAI6cVbnq4NwDmDZijaHMAyTjiNpOHpCpbW9E4DB7QrFJPzLTy2tc15X5b/FtoZa9fTP9w30nOstYVQ5llx/rcBlgbG2bKJUMcQSURncLpzs5nnpSGqLrXfVlj90JoZZPo5PzidhkVgJ4SjPfZ2dH/95aogSSOkbUg4v0Vtn/8MesuHofXcNh/KHe9FDkmPYTTjJRFqUzk81pkJU5d4UV0wn7PG3wToc0mUNEIpCxHlP88hRbUTVzgy7UmBSwPywnpbGyvwZDUzvkdV7dhBYGBDCs7wKkGbLF9yFILCUi/3r+MGoR2M/lMUAzV7Eqk0SmIP2cScBlTlf+N1qyA+eNx1g+curtbjjWIOsKYAyW3sgKC9GO7DGGQj5NwQZGzsRHoHC38fl5VOIMiDcF6Et4D3MZcspqcvKWRWamBHde1Am4XIIhRGjuVeUyLeVRczzMTqIJqB5S03NFlcMVsUyFN3WzRbSCBArG5wK9xgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "id": "toolu_01UePQyDXXUF5Gqasgv3BruY",
+      "input": {
+       "mesures": [
+        "Prix m² médian",
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Saint-Jean-de-Védas"
+        ],
+        "types_bien": [
+         "Maison"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3599
+     },
+     "cache_creation_input_tokens": 3599,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3599
+       },
+       "cache_creation_input_tokens": 3599,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 294,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 294,
+     "output_tokens_details": {
+      "thinking_tokens": 68
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "78cec7d6bee07512f82c880217e2b0d24a38ee372e870a915af10e7aa07da19a",
+   "latence_ms": 1480,
+   "reponse": {
+    "id": "msg_011ChbfRLP7dEn4SfpSVU4uM",
+    "container": null,
+    "content": [
+     {
+      "text": "En 2025, à Saint-Jean-de-Védas, le prix médian des maisons est de 4 056 € le m². Ce chiffre repose sur 77 ventes, ce qui dépasse le minimum de 30 ventes exigé pour publier une médiane.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 436
+     },
+     "cache_creation_input_tokens": 436,
+     "cache_read_input_tokens": 3599,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 436
+       },
+       "cache_creation_input_tokens": 436,
+       "cache_read_input_tokens": 3599,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 91,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 91,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

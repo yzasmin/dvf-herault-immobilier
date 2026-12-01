@@ -1,0 +1,58 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quel est le loyer moyen d'un T2 à Montpellier ?",
+ "appels": [
+  {
+   "empreinte": "b8e5fc85042ac0844b6bb1848b9186d9bb250a2e45f3c5385daeae8b89ea35c8",
+   "latence_ms": 1971,
+   "reponse": {
+    "id": "msg_011ChbfRSePZ91kfMKJPHnVo",
+    "container": null,
+    "content": [
+     {
+      "text": "Je ne peux pas répondre : ce tableau de bord ne contient pas de données sur les loyers. Il couvre seulement les ventes de maisons et d'appartements dans les communes de l'Hérault, enregistrées dans les DVF de 2021 à 2025 (nombre de ventes, volume d'affaires, prix au m², valeurs et surfaces médianes). Je peux par exemple vous donner le prix médian au m² des appartements vendus à Montpellier.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3595
+     },
+     "cache_creation_input_tokens": 3595,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3595
+       },
+       "cache_creation_input_tokens": 3595,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 162,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 162,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

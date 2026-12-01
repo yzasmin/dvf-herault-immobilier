@@ -1,0 +1,183 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quelle a été l'évolution du prix médian au m² entre 2021 et 2025, tous logements confondus ?",
+ "appels": [
+  {
+   "empreinte": "f14ee6e5a30327320247a263384f64cf07a747e92f3f3136bd72fbdea01c1eb9",
+   "latence_ms": 1899,
+   "reponse": {
+    "id": "msg_011ChbfXQyLy8a2KwXPP1MKD",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01VpiF9Qs2WLNTq1YpLVkaZn",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian 2021",
+        "Prix m² médian",
+        "Évolution depuis 2021 %"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2021,
+         2025
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3609
+     },
+     "cache_creation_input_tokens": 3609,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 226,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "1e76c16080948286ee7206c2e155bf8f3e898ac7f67935dd96c3964643ea518e",
+   "latence_ms": 2907,
+   "reponse": {
+    "id": "msg_011ChbfXZChb6NLXhEGD2SrB",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSpgkKEAgUGAI4AUIIdGhpbmtpbmcSDJAhJltIgIh20JBLChoM2xUbTHWM3re36t66IjAbaBSqwBP3Vv5+2v/BS7AS8vjfOXF9IHG1MRrLz9EpsEPDZ4tLGXvn6XMAI45Ed0IqwwivOS2eRawW7Q0B35hIYbz8eBQ1PyVvzn8nQMwAj5dr0YGkN7HPPwlWwNaOEIS3VRnfuLCevH4GNcfRjeDLc1vNXZ4RdKaVf7WzqlR+0UVZgeXEYdlsbbLONY9ZItHwL96TD7PAXQMgzxf00BUO7Bx3J3th9f6j4IFrKLNC5HgiavkqzwK0aGm570I5nJGj5YjsjG49QD4JVreUwprsouRhvnSbWuS6TqmQCgaORSi619hiRazj/jbKCRVDaEDq4n/HHt4z5SNS0LUdCuPtcHI9eqjcwIu0FOdKjIAAymzi8WH72m8MK6/UI5OMj+jDASTnMorOVJDLXxf82gGXbbLKv3xBzXw2hQSNp/j9wZs+V6jLNYqG1SbMiCLj6ZGqDotUrk+sdgfN6G1o+T/nYPr8zmNm0HHCLfcJMBfbdYgVlBWEnUtuh7C6wDXUl70Tgw8AqwIk6jXRMZS/AJvoHsqLuMPe+zHgUh+IaosxSDLgGnqn4FRMd671CKRltkgVtfcj3T5VXrzRag8nXH5debSujrAM5qLwDzO812ilh52nsEHV5kdYCOv2CguIAn9RlfeBJYN55dEW/X8X8xhycA80OaUI3ib+hJbp60PFn4kQ29bZd3QkS6Vl3wHvaYfois6yXz+28AI426n6qCV2F2WgBZzUxeBfiNp9UFf5wQ7M8f+rSAWFPc+Vd83PtWfHYAvDNAFa2qKXezKMuFDRZAzIBFX3d6SRBsOIot2vMEI2yZdWeTDiCCxigCLsKRD4qK2I+mkYSGl0uE+gl2DoQDBtpvHHyP39wX3t/g7SzvYBt5nwObLcfXuCXLo2YUR3pPqXw2jiDhOFeJHxdgg1qv7sQ203U+ujUQpc4PpOjg3cfvMhPrK9cTpZ93SapRfdobhQs7UnmXRTHrnfAKLOI7BQuD5TJ5yquK7Ff9zHliNlhragemWCWoPyQ/2/TgKS7k1Oe62LVDbqvoSjOa/c9ojdBQ8gQEotALuTfWs5vrPQuBdmk4si/O12rmYD3PD0OBTNnnwfgBIe3s9aGzGCSwiQvItnpLh8LcY9N4rWyCMQiUSG0q6fz/VW4FUYOobyNHgD/ernIOYJ9JKhOJ3aKL86QLz79lPxFd6Nk1TT6J/0feKHzs/R1lpsyEEhHeXLWBy/ljT6K9fGvgZh73WBhxJ31Ymf+Fsf47f9hHntMoGd+M8vkuq1JAHl7BKNOQz93tbUsZYrxnIcdayRwjABr+GVh09C7sPzWEDJ8OvLSnIlLgN5Ye+jtz5+uM4unL+Vsu8wQPBHkNO4XybuNJtrtOL+ue/+YMTfcIWiBizL30VOs6eu3rAHImRqFUrwhFYYMJPRJZ/tz5Se5ku0aBPdYFuSVQnpbDQc6360wHQ+MQ8S5Vf0j8s1kFu+RucL1wjQdHtd55d5aCK7+MclPCQWeuF8Bw787PS/tIM2HxVUQhFEBrL8WxgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "id": "toolu_01PdmXy865BSkoQKMoMGm3vP",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian"
+       ],
+       "axes": [
+        "annee"
+       ],
+       "filtres": {
+        "annees": [
+         2021,
+         2022,
+         2023,
+         2024,
+         2025
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "asc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 390
+     },
+     "cache_creation_input_tokens": 390,
+     "cache_read_input_tokens": 3609,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 434,
+     "output_tokens_details": {
+      "thinking_tokens": 218
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "c9f5867beac592d2b4c1fd78baed0ee10938058bb121fb1121c97c1b93d884fc",
+   "latence_ms": 3418,
+   "reponse": {
+    "id": "msg_011ChbfXmqivy3AXp4Nkz9Ao",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS+woKEAgUGAI4AUIIdGhpbmtpbmcSDAjaCU4CIJJD6DVFPBoMCYS27rYbGfGoL7E/IjAQfy/4fp8gsZ/JsNRHrSfTfYU/bPHsXnutBP+7EBFOQX9W5UqU0/OZNkysJQTII5QqmAppcxqHPKWoUsaTqmFEmQvUtTSRxy/AR/VqgdHfmi3NrmnnQKqvKaKerUafYAOlwPvPbhTQyp1VIHGEssymdKCTFVUbwMybEZTUOFbWBvvYPOIxBpxECROAcSakF6fy9D4yJ9/eOCEfYYY3Lx3kLRNFyGjm9KRb4ljDcyZYxqrN3nCLahhbW+iD97vgsjkUL44aNn78hcJfpG44f+5UvWsjQ08G0IE/EG/bLxNu31iIPvWQwvzL+jjVfWmyaAKWNBrpajVsNmWTRTVHBeDMvGrVNWrQl+vq7Sm9Xr6sR3+MkwLtt50glBe8LkMqdqT2uEFbjL8TjRxYPUSlXKYV+VY5wUzgoIW7bQK6DHmounIi4J5Y5/vqb9hl2oXMJf+VD4BUxJRMQx9VCOrukv9Yeai+QAq2Yh3+cUqGHFr3kUwYFbdYLfyLF7F9we/Lbij1RircfH8gvfgcOkDXBwcPdpwxC2V2cz5VvkTZEDdFOqTnMnfssV0XfkKYK9zDbp3B2T6LOeZsPQ4J03hgqiijRc0xGdSLThV4ubHK50lvhm2euPmEBtIxtBs/Qk7P15oJeG2Yup7M+SOJj2T6E/Dm0nP1NjGuvlIUAjvvumxg+Oubou82o6wgPGYvKMiWQ+SJntAO+Ycb9wK3SsHrHTiX2HdnvMt1cdaU30ue4ALiyQHeB209i7cAIwsgdY5diImV9gUAvUfjsExFleOdNFQ3kQSLyrQzgy8pq1u1M6XecrSUxVG/wX6ZtUorW1mG4ob0IwpDvgnVfy8zHj39rO3OGR8u3nJ/KaDVOMS9BifuPNVS0U5U0CTJ8fLuQcsq64jytgyNf8o5pjK32eUc5kundsJEz7SQksbJSzuMSKZs6lYio5kD0RqW+7aA9GYYv74pyVTrX0ljaRjin4AR9JrTOxxGmQXkzwKQjPoL+qNLAAWWKRuziJaVLSUpDn3AvFYDhsSjL0rrYmaU9Es0jKgEcmFndtkPAQEfv7HkBHccpAZAgn7wxrEeoIb2Zo+jxkIdY1DZyBxgqdYNU4B/eQd4S7BaQxIM0miWlUCa/nmgH/I2LPMxMyb9WQ11U2DZg+s4Ws2y0YLEzfoxSJkNxPy80htNPAmaiHZATKwQK7cvZZkWIQwJNnpHKeeQafZ64vabwMlHZLOLnf7TfPe4geQeJlSVb4GwqkcfVfVm707kq/hUgUjOtuB8vC05mBB/DHo4Ay8VMR7BlsXIvVWblH8HPo7X7V2UP2NXWKmp6bV9UN5fR9GFwY1/9MN8QLqnJ4ZtiCp4JVPfaNywI7nkj2vlB73lz66rgAQhkhUs4gSqiyjk6Ux4A/ATc7sEw2sFhS3XynD430gbdYH0xiy+nnalIpPxSwOVHn3GwW6QSSvePjgs2O16sZsNUDB2+CTRZ7JAXjt2XeaZ9NCtK0Hs6ffGMa1MoPdctzW6TE5DverKV9gyuVkqbBbezDmYwZA4V50MwxL3Fs5gHS9zCzJSayT2m9hvkMWsigGx9z75n+hHOc3jBXLXPgbX/AXMHP/A11wgrvuEPSLBQhhu56QhMws8Jt9N27Sv7dPo7u2t3XK5qbISz80xPWfL9qt/Yq35Xr2f9ga49MfEKFolwSespFt5IoR+N87epW+hLL+UUZzjtABYKJ5Y06FbycFJyP9+ZREXsFFt50Q/alaGYDBiIZ8qX1h3pn6Bab5jPe2TVuhkjSYevf8qSTK/cSL6LB2/7rqM0R0ib9WsLdXCPxgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Le prix médian au m² (tous logements, toutes communes de l'Hérault) est passé de **3 007 €** en 2021 à **3 301 €** en 2025. Sur la période, il a atteint un pic à **3 356 €** en 2023, puis a reculé à 3 266 € en 2024. Je ne donne pas de pourcentage d'évolution : l'indicateur calculé par l'outil (4,3 %) repose sur un filtre qui mélange 2021 et 2025, il ne correspond donc pas à l'écart entre ces deux années.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 670
+     },
+     "cache_creation_input_tokens": 670,
+     "cache_read_input_tokens": 3999,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 445,
+     "output_tokens_details": {
+      "thinking_tokens": 255
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

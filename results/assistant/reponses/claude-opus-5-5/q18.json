@@ -1,0 +1,145 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Compare le prix médian au m² des maisons à Montpellier et à Béziers en 2025.",
+ "appels": [
+  {
+   "empreinte": "3c836948950022a68ca293da9a68c4c735b3bfdd291d43e92f7337e0645e5f84",
+   "latence_ms": 2223,
+   "reponse": {
+    "id": "msg_011ChbfQWyp3n9Ays8HKKNUy",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01S2WfHyi9My3sJPXSJV1NdC",
+      "input": {
+       "mesures": [
+        "Prix m² médian publiable",
+        "Nb ventes"
+       ],
+       "axes": [
+        "commune"
+       ],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Montpellier",
+         "Béziers"
+        ],
+        "types_bien": [
+         "Maison"
+        ]
+       },
+       "tri": {
+        "mesure": "Prix m² médian publiable",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3602
+     },
+     "cache_creation_input_tokens": 3602,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3602
+       },
+       "cache_creation_input_tokens": 3602,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 239,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 239,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "3d0dacab8f7f7a48e76c789a474d1448580f59ba61c5e98b36e1f38b0fdf7c12",
+   "latence_ms": 2111,
+   "reponse": {
+    "id": "msg_011ChbfQgVJXWfz3rJAtLPnH",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSjAYKEAgUGAI4AUIIdGhpbmtpbmcSDJ/GCu2LRxN9uI/cyRoMedZ9ZhQuI5te/D/MIjDSNkPi1ikVglNJttgA3hriwTWGuYgUFLdxnTl71Hdx/zedF3j+4JXEqRs9xPVUglUqqQVH7M+giB6c29Ofqy3aU2eErSlpahAUalr14WJuM08expnt96TpIKwem6BIb4z74FsR3zjTdFqA1HKzbvRot+5C3PJR45MSJj0weBuURRRd1/ve7NQQZXoDaE/mAtS6YBCWDXsuIWY0U8Zx+bCrQoNMykAifpH68J5xy1t0vWhyOFzu/ylEskHISaP6Fh5ejItU8OV5Rt5WwrCj+v4KlTrDm15U1C+4WqKFMVEVxuDIanweE18CAjMv3weBGME/1EHsdUaF2PtgJbMkFSLpPNaPaVVRnPfVd2FCrIHXm+gMnzuWU4tvAFwhKumzIm3TLzvTgvGQGZflBMRb9fZ9QK3JS+k8gtfiukgAeiEeGqHobroZfv9EmWF1JZ7jWvMKMjZzd5touyKUf1Xhmwh3x4LnAMXycdwYCARV3zp5MhYX91MF7L/0FatI9WFfttvBA1MY8b0MzyTBPYMBi+4Ja/qMavOUGPqFSAmMpgvokyv8fyEsc5jNc4o0Vk2HxyIR1I6Nf9NL0a8h+TaNg6uuo1D8mO9cJCviQDPUQ6F1/U3uZCH2SZq3ENoYJY9336dlhMCjiH/Ot97I0D9/9ItbLGxCM6ECTxIFKkh/BImfZRWyJ/qiW1JaiUdL60oFupif5Ccgz9QyRhqwLia6obl29zZMGEzUsm8kS8HKShN3EwWAv6ZI5IZfFcA+MB2kaT5vGCEixwFhovHH7VbIMzx1KohYkqRiIhnDnpTiljr+vRdJpup7P8W1gVFrSwq5UfrF5i3eA5XkxMQL6YSS2srYqzLI3dxCjBQukK7L/t9JJbB0wveJqDRu1nNry1cBg5BHzB641KYDl9Bg15Ua8e7PAfdgOo9CHtQkp1UZV0j7mbCJidrIBhdp10sZwQQ2ZzQUJk/s+KmoFU6xB+sYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2025, le prix médian des maisons s'élève à **3 809 € le m² à Montpellier**, calculé sur 455 ventes. À **Béziers**, il est de **2 267 € le m²**, sur 496 ventes. Les maisons sont donc nettement plus chères au m² à Montpellier, alors que les deux villes ont un nombre de ventes comparable.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 448
+     },
+     "cache_creation_input_tokens": 448,
+     "cache_read_input_tokens": 3602,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 448
+       },
+       "cache_creation_input_tokens": 448,
+       "cache_read_input_tokens": 3602,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 178,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 178,
+     "output_tokens_details": {
+      "thinking_tokens": 49
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

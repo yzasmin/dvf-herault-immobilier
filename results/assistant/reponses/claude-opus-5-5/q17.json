@@ -1,0 +1,142 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quelles sont les trois communes où les appartements sont les plus chers au m² en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "aec75e2d9609e50c4eff2794bcedc3cc155b570f57ee2783eadaf298c265ce4e",
+   "latence_ms": 2139,
+   "reponse": {
+    "id": "msg_011ChbfQCsdtPNqgURQpdVFc",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01DozqSkvqAncD6nKhyPWv1p",
+      "input": {
+       "mesures": [
+        "Prix m² médian publiable",
+        "Nb ventes"
+       ],
+       "axes": [
+        "commune"
+       ],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "Prix m² médian publiable",
+        "ordre": "desc"
+       },
+       "limite": 3
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3603
+     },
+     "cache_creation_input_tokens": 3603,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3603
+       },
+       "cache_creation_input_tokens": 3603,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 227,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 227,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "bf3b47019f65f32c38101be5220692a282bb5183a11b2e05ef14dbc4642c6bfd",
+   "latence_ms": 2137,
+   "reponse": {
+    "id": "msg_011ChbfQMgTxWk8GCBjCL7b8",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS4QUKEAgUGAI4AUIIdGhpbmtpbmcSDMdwdpUGAofwwUrPvRoMCDvxIMCmsW1dfsugIjCVRzwWRxEn/sarwvPAfo4zJ6DrQslwC3N7Hsj0XAA9NL4YLcfQEwNO4uyQCtl1G6Iq/gTU2crJgfmMSR8/hE6nul44Sl2p0mRTw92QmnlPoveo32oyBiVvOGs9eGG6lbm309FKkurh4lpkn4HiExDh2Ycs7C1TZd2boiqVRJ7iwvzAYR7wyD6IA9fk8LtsJxcvDE5V85OeA9NKenrnD6beyjisANsMd/qBYnnUTS7zsJ+oUN82BhA4UFqISchiSJQ4C3ciZCUm9dt7pHVzORMR57h/el0ZKzFiHEmW4rtoMEmQqCddfcE0wA44iIk+FoTuaiwYmsh509KgSVtlTTZ9r+mLxJIfx/xrMNZD07A5b0S2dvj/mSgrRNvwo+tV+rsMuNmLmsbSDQBH03YKRX+/ESXYBJvmU46cIWGnan88ejSR1OSQxmbaG/rZ2zUadRIGFxL3am9M0FcfHg5Q+EeADS2nmZcQY8SoqXKNbMARYuH09aLoKOGGK+uUEKgCt5jEUJ2+ABe/2fhX+egouwHdWddHM6Ij2f4sBMFDRJrVhcVQ6BoDPrhLZ3q+wHbsAV9q9PK/3q9J9efcCP/n7FsWSjYOduea6Q42txPIDKPyZKvtWBW/zueXdHO6I6DzvAJdOrPugjVVNmdzklK9Zy7Q62PRw0pUOSvfnyCO3CjKwWVgvfBikDnHjco7+HCnTQ1QMb2xEY1+XeVX/zkVi6Ac68f/ojgDbZdX/UedvlvSlfpctuHd2XuaDVCS25MW87t4YRjmwaLRpuD99wzytNs1fTbIhy2hJIuWwokZj0NLWCp/rxJRlTWv/IoqhiYBry5A7Vt7e4gjwPHXjLHvaj7bRSfHhKGjdwWjQo43Z7uMiAGe+dw0wB9d66OMpS80xVGoP3AIJlZLTsNnRc7rMQV9zxgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2025, pour les appartements de l'Hérault, les trois communes au prix médian au m² le plus élevé sont La Grande-Motte (5 232 €, 671 ventes), Palavas-les-Flots (4 895 €, 226 ventes) et Lattes (4 658 €, 141 ventes). Seules les communes d'au moins 30 ventes d'appartements dans l'année entrent dans ce classement.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 471
+     },
+     "cache_creation_input_tokens": 471,
+     "cache_read_input_tokens": 3603,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 471
+       },
+       "cache_creation_input_tokens": 471,
+       "cache_read_input_tokens": 3603,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 194,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 194,
+     "output_tokens_details": {
+      "thinking_tokens": 50
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

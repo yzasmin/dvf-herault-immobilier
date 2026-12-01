@@ -1,0 +1,144 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "En 2025, le prix au m² des appartements à Sète est-il au-dessus ou en dessous de celui de l'ensemble de l'Hérault ?",
+ "appels": [
+  {
+   "empreinte": "5c0c7129bc29c6ad54536c6f41b07d08507337954bee24ba5bc559c6260f9a1e",
+   "latence_ms": 2191,
+   "reponse": {
+    "id": "msg_011ChbfLCm5c1c3xK49RqjGF",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01Ro9ykzeGA7qd1CnwYXHbTR",
+      "input": {
+       "mesures": [
+        "Nb ventes",
+        "Prix m² médian publiable",
+        "Prix m² médian Hérault",
+        "Écart à l'Hérault %"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Sète"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3622
+     },
+     "cache_creation_input_tokens": 3622,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3622
+       },
+       "cache_creation_input_tokens": 3622,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 245,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 245,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "f94dd5b893c6ca60d335a8b2980de744953d442e091f4b6d42b500a026732900",
+   "latence_ms": 2225,
+   "reponse": {
+    "id": "msg_011ChbfLNCMUEUceqRAFa9Dd",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS1AUKEAgUGAI4AUIIdGhpbmtpbmcSDJ+Q34wzkaYh8/gVMBoMQlv+PldAmx+2WRPoIjBzo9g0y2GygVYAICiTBvESHE4DWYn1CiAV7WXyVG9AlrfeaQXOI+NJSaw42zLfW/oq8QSKsqXvCuu5iOqNoUQ3vQ3elpwyjHQr7HoNKzQhM+sgKYgt7Cv2cNGdLqoZhSAkf9sE994MqTLY3cKAGUxz0K/O4Q9QkFS5xcYErRi7Ca6CyN4WWQrztpBklfSREuA1TjyKOd3LNOTAvU/eNMxkbnKUNn3PPYC1dgos4jC/cF56E6Kdbp3V9n6zLUuEsKKbHxQG03JY9RcMYacRFUbb3x2IDUv2OOA1qGXwN2U8Ufy+fX7zX1rE8bNkO8Qnm3JPP4IbiRflmKCQ+Umfqdk5ZPJRa8zf5S4ylnsN+Yd2+IfPu04Eir+xnT5wh0I6yH/g2bpKcDwTC9Mhbj9ETHJE6fD85FEszmzqijXZHpauMUjV3CFg1/7NqvtaR2Twi1oI330WDLo6XZf6r3byhLy06eo87Olr+A8yV0ZQVBZa8gzcuzr0N71rOMttw3aUbTyHiz0jcMh6NeUDU76UQ7xigYx3AzwpvOQFWp1Xig2Dg+5GurOBs4XtwNhoYxmEJAt/rm8u+494KXvXLJTgIO/JnVjLRmiCGPoAALs4i1eV7B6v5CEGP0noiHcL1XQQgMJCPinoCOuMPdxLUSRt6aD2KFK+NwwcjN+35/Bz5gutrLlmdP6pLqYuc1PUgXZqwxWpZydsSvdqJ6oM+7lOGrCVULgSkMtR/Z1ju0qBfnWm238PCWHoRLDGysaWd122szKLZxCL7nDhTprm6Lo5iLA1UpVH1BO3WqyPRGDYdGiM2ihVTeuSnuDk3EG78xhxwX4s32uk7Lw17w72yiKhqzyBuPc0R/pLNg35FSYrgjPtXaYHsU0EftJX25e9LUsOGuYMo99uGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "En 2025, le prix médian au m² des appartements à Sète est **légèrement au-dessus** de celui de l'Hérault : 3 497 € contre 3 483 € pour l'ensemble des appartements du département. Cela représente un écart de 0,4 %. La médiane de Sète porte sur 883 ventes d'appartements en 2025, ce qui dépasse largement le seuil de publication de 30 ventes.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 449
+     },
+     "cache_creation_input_tokens": 449,
+     "cache_read_input_tokens": 3622,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 449
+       },
+       "cache_creation_input_tokens": 449,
+       "cache_read_input_tokens": 3622,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 176,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 176,
+     "output_tokens_details": {
+      "thinking_tokens": 32
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

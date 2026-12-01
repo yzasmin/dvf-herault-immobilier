@@ -1,0 +1,49 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Quel sera le prix médian au m² des appartements à Montpellier en 2027 ?",
+ "appels": [
+  {
+   "empreinte": "39ffb269da9694e4c797ee8a8dcd19dc412ccd318f83d71de9d73042e2d6167b",
+   "latence_ms": 1492,
+   "reponse": {
+    "id": "msg_011ChbfaixftK6tWHmi1sPsg",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSuwcKEAgUGAI4AUIIdGhpbmtpbmcSDJ3PIa12zFmWXG2cbhoM4gw6nvCNGW2dKiqJIjA2JDQevUjVPRFV9PJigm/c0OIaDOT++/8eXs/ifjBl+pk/8Jjmo4LoXWY8bQ9Zkfoq2AbhZworSOxsU9trcIFOT1PfGHUBqDWx9jEzCyIZmwxVBjZH1eE8TRxWMNFdbLpiO0I5BuvM7u/k+HWH2Xyw6yTXOM1KOjKMRFijA7htVXtPdWbAEzxxAE3N3dpxUBV0NVXepa0bUSR+EGid0XBwl3ybDYrshUXWQm40Mlp/InULv+YnpsUJt6aA4oWFa5SJiSF7B6XqLN8eZQy43URgS3NvBMmMAxqvPrhdd6JEDDvruz/vqnXFcMhmxXsmNDNvcZXq4Zk4su/mc/EajPNFL2JXZrzt0t+NSQQ7/hrhAhhFBKgqHloqhxs+B0wvCrsW3L/2hwvZ1KBXlc7SgcoTd1fHaw+XYrtX6tODs4802nHHLXmrgM2hoijb1gU4qiaCx7i4PrNJmJTLY0+4SSjUCWGTgGa2vfRRxL3tALol+Nkn1BlD3C6g/TwWYqiRboMlmgynF675v68Gcdo75sg4zJHiK3Tbt5Ki9i4LSv57ZU6VzUoGC8HxkF5SfXeAlcI+cXQCohUz34XLXyHhqq/OY8n2Ay1IKu9GVw/oBXF2yMkd5OnHROUt5qa+i7/BSGE7e5uIm1+4VFSuPlkLnkBmKvFS+tfGI3CbL/5Jd3/KxnXBvEAyDhGBWJ+hmvnnfssS/+xS8TOAxM1Ea/xPcXg/u25loE7moJkyTwqH+hFAHBQihp4m3JeXL5RJI92A929gKQQh+JPM0xmDJFJQLGArlKoJMtDvalPRdLogMwEZi5Bs6ddyTCUBoaKW/0Un+5C8vGNYFBnJKcHscZpdkqQ//gOLaguCaug2kOUweaQavnPokVs1gO0WQ//BQaBE1q6ChpFeEnKBtJLpiH2qXNbgaLWB952aazuNKC3R3AAyR0VewliMcAfYi2/YWXaKvINGpZgv9A3oS96wEVlAVjYLDUbYyg4mYaX+HpnmNiJ1xKAPgnQo8qYVbH34a8msBAZQp0TVr/qprb2eZfbU5jd2C8JX4dbXcNYa3veNZHWTK+Bdtmy+9A3jAM3ooHKNrYzLCf5BR9lCbblwg0N6daUjgOY53dURhVYzEQclyjLWdmwaYCxE3+/TO7CjgC1ehjiHo7dP2XeZzEb9z5By7XuScMTxj/S755nOzLx705mCfvzuZ2uGeBJ/0ph2GAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Je ne peux pas répondre : le modèle ne fait pas de prévisions et couvre les ventes de logements de l'Hérault enregistrées de 2021 à 2025. Je peux en revanche vous donner le prix médian au m² des appartements à Montpellier pour une année passée de cette période.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3600
+     },
+     "cache_creation_input_tokens": 3600,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 218,
+     "output_tokens_details": {
+      "thinking_tokens": 115
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

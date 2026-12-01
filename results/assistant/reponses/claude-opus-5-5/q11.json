@@ -1,0 +1,139 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "De combien le nombre de ventes a-t-il baissé en 2023 par rapport à 2022 ?",
+ "appels": [
+  {
+   "empreinte": "36f10dadf832e194da6253a8ee274a6022f66424b5611a81dcbe01fc9df79992",
+   "latence_ms": 1872,
+   "reponse": {
+    "id": "msg_011ChbfNUMF2dVDTCeh4dT7g",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01BoBaCTwK9vNkoTtX2weiou",
+      "input": {
+       "mesures": [
+        "Nb ventes",
+        "Nb ventes N-1",
+        "Évolution volume %"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2023
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3605
+     },
+     "cache_creation_input_tokens": 3605,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3605
+       },
+       "cache_creation_input_tokens": 3605,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 215,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 215,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "9bd62e1e18639ac983d3bbcc136ac0c407336de83983f167654248aefa2e4b33",
+   "latence_ms": 2647,
+   "reponse": {
+    "id": "msg_011ChbfNcVPuoHVKCzYWZRhr",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSpQcKEAgUGAI4AUIIdGhpbmtpbmcSDB0gl/4gYGG8ndt8dRoMAeKUVDOAbFQQk/VmIjD7qVhuTofJP68GBUfddAu1QXgvjubF6TYx96iQ/Yvq9888XKPsEaSQqoLSlMVACBUqwgan9qbs/Hb9Dti7BvkNnj28+H5yJ4x5PHAeEpmIbVq62sGTXreas9hNDXk/42h1uhRYv0F+GR+t8CGs7Ts4FJIYAeqzjSaz0Q8hpUQauQl6bPo2W7siIgF3D8Napu5r9wH6N1JgjCz2qnjfcY6Fskg2nC2jXeblu9qqIMv92e8o5HgFFucQtDLuO3O9eSkaxKLRgTQSoQ5kfKFyLG/rXzq2I/J6tLpqdhA2w6a696xkrLRh5px975dSE+lBmJgRaDy9QMQV+GZAlKfGW1wHoXTTrZlGv0PB2m0gcixsAL1FjbDdGlR2Z3GE2TAELV+p0Bn4eaCfDjZJ01LYrGsZESjLnzU/GQYccZN0hnl5UXDrCy8CvXjhP/uLwq8vBUticsPHGq9Q2q233Gt/njSZmaYIYf0aGyD4Qq9645Hr4coTmqaaX6hiEAR01/iV+jZA8ek3qMnnfdQzp6s0y1lOQqYi7YscXQgOnAzQf9q3ZPgD9zIl0NtrfoEyZFt7j1tO2wQW4mTlatw64IV3uZ9qn09p48T8b8z++vm9fXWSCnRESWDempQlzvFAw5+bfcNa2wFuJIdWwVqQZvIAZFd68YMu2Pt2SeuKY0quZk/jLjzJ9XvZa8hKQpeRvlJmiF9WIgnQ2nFP8mDX1l6oCP/RwxRF0DdKuQAVCxCAO9l2gKPWuxrd/+C7EEaFL55iCtR1QRYDdk3kh5u7uMwS2gOFyBWNaRGs78Zwkt3Rp6wieQqBDoghR7zDZ2tgKABRzWnzLlI9kqjI9yS1IgGGJ6qsm6IhLFO/OiEKNjgmnVPcqLDxfPIDghLzM2ItYLfDAY7tKSanVxch1imGcX22GWaUrksTkVfJLg52YjTVaD4ihGXEYe2hEJ3G8LUBqTPeRt8775NARuvkv6L57Jr/fXBsbEQIUlkr/o/Vi8dd8sMp7Wk2I/8qUg/izQVxAsN5I6xjBtxLDEfEDEZKtSDosvalek/rT6w7W6Ncs29hvVKzwkUrUR8Sqxqd4rCUsetvavevnRtHs2kZiKE6xLzNSw5M+ma41JOG+MYhlwB/1gByVcI+QZ4XXFb8PmbRsfThvjeu5cFhy8jWY4Xs04vu/JxbmqPb8xUYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Dans l'ensemble de l'Hérault, toutes communes et tous types de logement confondus (maisons et appartements), le nombre de ventes a baissé de **-19,8 %** entre 2022 et 2023. Il est passé de 24 453 ventes en 2022 à 19 601 en 2023. Le modèle ne calcule pas l'écart en nombre de ventes, je vous donne donc les deux totaux.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 343
+     },
+     "cache_creation_input_tokens": 343,
+     "cache_read_input_tokens": 3605,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 343
+       },
+       "cache_creation_input_tokens": 343,
+       "cache_read_input_tokens": 3605,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 235,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 235,
+     "output_tokens_details": {
+      "thinking_tokens": 91
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

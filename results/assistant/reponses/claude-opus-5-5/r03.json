@@ -1,0 +1,63 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quel était le prix médian au m² des appartements à Lyon en 2024 ?",
+ "appels": [
+  {
+   "empreinte": "9142ec157f228cbd5e2dbbdc428dc88e77cd87b47849073f2ad53938fd32a1ea",
+   "latence_ms": 2240,
+   "reponse": {
+    "id": "msg_011ChbfRnrZoVB1WKyNJDCNf",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSoAYKEAgUGAI4AUIIdGhpbmtpbmcSDFy3LNIhqDxAOHc5RBoMOscqc1wchBMOUuZcIjC9DfRWrX5URtka3wmv8r3c2lnwNH/PzaF5P0PLfLzbkhxHQAEZlR9No0KWHduLRTUqvQUnoksioa7aV0frmL/7CYB3mV2IOIz1L0CKOBGTCRbiIJJ6hhCv2Ms3uEm15Mxr0vMJXAFsg75eU6EuHCurKGWxstGmOo0efRfymB6KGThHl3vo4B783DHc2/rh5MjQUzESmhZLYIOFZJjsRwM/PN/B42hU7xgfDyNzRfmr5OshANn0jEJC4RPA8/CSDhAHtZx/K9MwS+9wdlRIYzMYMYOwmVqvvQuA7e9T9NK5m7cLWrSlKmsYEK/p/wWQszdXjspqvGHEorQTVUCSgFcbJyKdP3I9IZdYoN3skvk9/r+pRu5AcFda1+5OZOfUsl4SJP2SfFikVFuW1i9r9w1xSKvQMrF3lftRB7hIul6JOgV4WZ9VnCAZ+DZv0AAeVDguyh1EYPBcOMIBfQX6WMMFREf/Z50/qjk1sIgzDr8WGfjo6goBNfhPKM4do3re53b557FERO9aMtS6fq5FBsqu9TRB2FcpogR/5CzkiV1+7mlkyTlxDbmEiYatUhh0LzEMobecDV5oo6JgkuFpcuNz4GeKG3RDbWaaRd9HGX6jtTSO6gYyy9rBJrjfKsYvUjYttOD+l3vMVOn8aFi7jpsQLETciiCyaWpEfOPXYAab73F/xtLB0SwTRhwdDasvaXJzkjEyh6ncJkHeixh/Z+nM7lfQHVvDdTia38NkIpxaKb/sMEMZqXeTqTlc0Ojr6iT+qzrsqz5H1oU089ArEScR/+yx4nz2RQUJnFzCwYVD0qg2wWYArg2lZviAXmOzTAbL/VpZ3q2FaBRhBDJd1zN3YRHlrD32yCgm+1BNmrPg+G1OCDczgYq/tvaRjuvvbcNgk8BebllO7KQ2ZnN5dxBsqj6+cQgYuL2/9FxVer9KdVYDcV37/Frq2D8Mgu1WKkWdMI1evQ3vUTVFtnphhIsh0T/ozXOn3WX70ht5Fiy0mhgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Je ne peux pas répondre, car Lyon est dans le Rhône et non dans l'Hérault. Le modèle couvre uniquement les ventes de maisons et d'appartements enregistrées dans les Demandes de valeurs foncières (DVF) pour les communes de l'Hérault, de 2021 à 2025. Je peux par exemple vous donner le prix médian au m² des appartements à Montpellier en 2024.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3598
+     },
+     "cache_creation_input_tokens": 3598,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3598
+       },
+       "cache_creation_input_tokens": 3598,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 214,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 214,
+     "output_tokens_details": {
+      "thinking_tokens": 67
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

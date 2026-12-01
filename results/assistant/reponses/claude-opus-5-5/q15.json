@@ -1,0 +1,137 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quelle est la valeur médiane d'un appartement vendu à Béziers en 2025 ?",
+ "appels": [
+  {
+   "empreinte": "d8ee6fd6388c07be288021c0041e2de2ad8723ca502626219b89ab5a1e4a3719",
+   "latence_ms": 2251,
+   "reponse": {
+    "id": "msg_011ChbfPdaucBkc2fKvNNeAe",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01M1tixQBNbEXZcSDCnGfYEb",
+      "input": {
+       "mesures": [
+        "Valeur médiane",
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Béziers"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3603
+     },
+     "cache_creation_input_tokens": 3603,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3603
+       },
+       "cache_creation_input_tokens": 3603,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 217,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 217,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "89c885891c4c1002d166821d9e80c5edc8358c5efd36e439f5d747a81a358c70",
+   "latence_ms": 1430,
+   "reponse": {
+    "id": "msg_011ChbfPoWhHafqk9HKC6G99",
+    "container": null,
+    "content": [
+     {
+      "text": "En 2025, à Béziers, un appartement s'est vendu au prix médian de 100 000 €. Ce chiffre s'appuie sur 765 ventes d'appartements enregistrées dans les données DVF sur toute l'année.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 346
+     },
+     "cache_creation_input_tokens": 346,
+     "cache_read_input_tokens": 3603,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 346
+       },
+       "cache_creation_input_tokens": 346,
+       "cache_read_input_tokens": 3603,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 81,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 81,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

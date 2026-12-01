@@ -1,0 +1,1086 @@
+{
+ "resume": {
+  "modele": "claude-haiku-5-5",
+  "effort": "medium",
+  "questions": 26,
+  "exactes": "19/20",
+  "refus_corrects": "6/6",
+  "appels_outil_par_question": 0.85,
+  "latence_mediane_s": 3.4,
+  "cout_total_usd": 0.0187,
+  "cout_moyen_usd": 0.00072
+ },
+ "questions": [
+  {
+   "id": "q01",
+   "question": "Combien de logements ont été vendus dans l'Hérault en 2023 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "En 2023, 19 601 ventes ont été enregistrées dans l'Hérault, maisons et appartements confondus, toutes communes confondues.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Nb ventes"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2023
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": []
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Nb ventes\", [Nb ventes]\n    ),\n    TREATAS ( { 2023 }, dim_date[annee] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 247,
+    "cache_lu": 3597,
+    "cache_ecrit": 3884
+   },
+   "cout_usd": 0.000646,
+   "latence_ms": 3353
+  },
+  {
+   "id": "q02",
+   "question": "Quel est le prix médian au m² d'un appartement à Montpellier en 2025 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Le prix médian au m² d'un appartement à Montpellier en 2025 est de 3 425 €. Ce chiffre porte sur les appartements vendus à Montpellier au cours de l'année 2025, tous mois confondus.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2025
+       ],
+       "mois": [],
+       "communes": [
+        "Montpellier"
+       ],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Prix m² médian\", [Prix m² médian]\n    ),\n    TREATAS ( { 2025 }, dim_date[annee] ),\n    TREATAS ( { \"Montpellier\" }, dim_commune[nom_commune] ),\n    TREATAS ( { \"Appartement\" }, dim_type_bien[type_bien] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 290,
+    "cache_lu": 3601,
+    "cache_ecrit": 3931
+   },
+   "cout_usd": 0.000673,
+   "latence_ms": 3610
+  },
+  {
+   "id": "q03",
+   "question": "Comment a évolué le prix médian au m² des appartements à Béziers entre 2024 et 2025 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Le prix médian au m² des appartements à Béziers est passé de 1 767 € en 2024 à 1 833 € en 2025, soit une évolution de 3,8 %. Ces chiffres concernent uniquement la commune de Béziers et les appartements.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian",
+       "Prix m² médian N-1",
+       "Évolution prix m² %"
+      ],
+      "axes": [
+       "annee"
+      ],
+      "filtres": {
+       "annees": [
+        2024,
+        2025
+       ],
+       "mois": [],
+       "communes": [
+        "Béziers"
+       ],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "asc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        dim_date[annee],\n        \"Prix m² médian\", [Prix m² médian],\n        \"Prix m² médian N-1\", [Prix m² médian N-1],\n        \"Évolution prix m² %\", [Évolution prix m² %]\n    ),\n    TREATAS ( { 2024, 2025 }, dim_date[annee] ),\n    TREATAS ( { \"Béziers\" }, dim_commune[nom_commune] ),\n    TREATAS ( { \"Appartement\" }, dim_type_bien[type_bien] )\n)\nORDER BY dim_date[annee]"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 428,
+    "cache_lu": 3607,
+    "cache_ecrit": 4102
+   },
+   "cout_usd": 0.000763,
+   "latence_ms": 3454
+  },
+  {
+   "id": "q04",
+   "question": "En 2025, le prix au m² des appartements à Sète est-il au-dessus ou en dessous de celui de l'ensemble de l'Hérault ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "En 2025, le prix médian au m² des appartements à Sète est de 3 497 €, au-dessus de l'ensemble de l'Hérault (3 483 €), soit un écart de 0,4 %. Ce chiffre porte sur les 883 ventes d'appartements à Sète en 2025. La référence « Hérault » désigne les appartements de l'ensemble du département sur la même année.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian publiable",
+       "Prix m² médian Hérault",
+       "Écart à l'Hérault %",
+       "Nb ventes"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2025
+       ],
+       "mois": [],
+       "communes": [
+        "Sète"
+       ],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Prix m² médian publiable\", [Prix m² médian publiable],\n        \"Prix m² médian Hérault\", [Prix m² médian Hérault],\n        \"Écart à l'Hérault %\", [Écart à l'Hérault %],\n        \"Nb ventes\", [Nb ventes]\n    ),\n    TREATAS ( { 2025 }, dim_date[annee] ),\n    TREATAS ( { \"Sète\" }, dim_commune[nom_commune] ),\n    TREATAS ( { \"Appartement\" }, dim_type_bien[type_bien] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 631,
+    "cache_lu": 3622,
+    "cache_ecrit": 4239
+   },
+   "cout_usd": 0.000882,
+   "latence_ms": 4742
+  },
+  {
+   "id": "q05",
+   "question": "Quel rang occupe Montpellier parmi les communes où les appartements sont les plus chers au m² en 2025 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Montpellier occupe le 17e rang des communes de l'Hérault où le prix médian au m² des appartements est le plus élevé en 2025, avec 3 425 € (3 976 ventes). Le classement porte sur les communes ayant au moins 30 ventes d'appartements en 2025, et le rang est attribué parmi les 25 communes publiables.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Rang prix commune",
+       "Prix m² médian publiable",
+       "Nb ventes"
+      ],
+      "axes": [
+       "commune"
+      ],
+      "filtres": {
+       "annees": [
+        2025
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "Prix m² médian publiable",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        dim_commune[nom_commune],\n        \"Rang prix commune\", [Rang prix commune],\n        \"Prix m² médian publiable\", [Prix m² médian publiable],\n        \"Nb ventes\", [Nb ventes]\n    ),\n    TREATAS ( { 2025 }, dim_date[annee] ),\n    TREATAS ( { \"Appartement\" }, dim_type_bien[type_bien] )\n)\nORDER BY [Prix m² médian publiable] DESC"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 703,
+    "cache_lu": 3611,
+    "cache_ecrit": 6622
+   },
+   "cout_usd": 0.001216,
+   "latence_ms": 5270
+  },
+  {
+   "id": "q06",
+   "question": "Quelle part des ventes concernait des maisons en 2022 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "En 2022, les maisons représentaient 44,5 % des ventes, toutes communes de l'Hérault confondues. Le chiffre porte sur l'année 2022 uniquement, sans filtre de commune ni de mois.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Part des maisons %"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2022
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": []
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Part des maisons %\", [Part des maisons %]\n    ),\n    TREATAS ( { 2022 }, dim_date[annee] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 274,
+    "cache_lu": 3593,
+    "cache_ecrit": 3884
+   },
+   "cout_usd": 0.000659,
+   "latence_ms": 3359
+  },
+  {
+   "id": "q07",
+   "question": "Quel était le montant total des ventes de logements en 2021 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Le montant total des ventes de logements en 2021 s'élève à 5 397 929 925 €. Ce chiffre couvre l'ensemble des communes de l'Hérault et les maisons comme les appartements, sur l'année 2021.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Volume d'affaires"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2021
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": []
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Volume d'affaires\", [Volume d'affaires]\n    ),\n    TREATAS ( { 2021 }, dim_date[annee] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 279,
+    "cache_lu": 3592,
+    "cache_ecrit": 3889
+   },
+   "cout_usd": 0.000662,
+   "latence_ms": 3385
+  },
+  {
+   "id": "q08",
+   "question": "Combien de ventes de logements le modèle contient-il au total ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Le modèle contient 105 463 ventes de logements dans l'Hérault, toutes communes, tous types de biens (maisons et appartements) confondus, de 2021 à 2025.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Nb ventes"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [],
+       "mois": [],
+       "communes": [],
+       "types_bien": []
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nSUMMARIZECOLUMNS (\n        \"Nb ventes\", [Nb ventes]\n    )"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 257,
+    "cache_lu": 3592,
+    "cache_ecrit": 3875
+   },
+   "cout_usd": 0.000649,
+   "latence_ms": 2525
+  },
+  {
+   "id": "q09",
+   "question": "Quelle est la surface médiane des appartements vendus en 2021 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "La surface médiane des appartements vendus en 2021 est de 45 m². Ce chiffre porte sur les appartements de l'Hérault vendus en 2021, toutes communes et tous mois confondus.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Surface médiane"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2021
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Surface médiane\", [Surface médiane]\n    ),\n    TREATAS ( { 2021 }, dim_date[annee] ),\n    TREATAS ( { \"Appartement\" }, dim_type_bien[type_bien] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 529,
+    "cache_lu": 3595,
+    "cache_ecrit": 3899
+   },
+   "cout_usd": 0.000788,
+   "latence_ms": 4705
+  },
+  {
+   "id": "q10",
+   "question": "Quel est le prix médian au m² dans l'Hérault, toutes années confondues ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Le prix médian au m² dans l'Hérault est de 3 224 €, toutes années confondues (de 2021 à 2025), tous types de biens confondus (maisons et appartements) et toutes communes incluses.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [],
+       "mois": [],
+       "communes": [],
+       "types_bien": []
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nSUMMARIZECOLUMNS (\n        \"Prix m² médian\", [Prix m² médian]\n    )"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 268,
+    "cache_lu": 3600,
+    "cache_ecrit": 3898
+   },
+   "cout_usd": 0.000658,
+   "latence_ms": 3313
+  },
+  {
+   "id": "q11",
+   "question": "De combien le nombre de ventes a-t-il baissé en 2023 par rapport à 2022 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Le nombre de ventes a baissé de 19,8 % en 2023 par rapport à 2022 : 19 601 ventes contre 24 453 l'année précédente. Ce chiffre porte sur l'ensemble de l'Hérault, tous types de biens confondus (maisons et appartements).",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Nb ventes",
+       "Nb ventes N-1",
+       "Évolution volume %"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2023
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": []
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Nb ventes\", [Nb ventes],\n        \"Nb ventes N-1\", [Nb ventes N-1],\n        \"Évolution volume %\", [Évolution volume %]\n    ),\n    TREATAS ( { 2023 }, dim_date[annee] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 428,
+    "cache_lu": 3605,
+    "cache_ecrit": 4059
+   },
+   "cout_usd": 0.000758,
+   "latence_ms": 3927
+  },
+  {
+   "id": "q12",
+   "question": "Quelle a été l'évolution du prix médian au m² entre 2021 et 2025, tous logements confondus ?",
+   "refus_attendu": false,
+   "correct": false,
+   "echecs": [
+    "valeur absente : 9,8 %"
+   ],
+   "texte": "Le prix médian au m² (tous logements, toutes communes de l'Hérault) est passé de **3 007 €** en 2021 à **3 301 €** en 2025. Sur la période, il a atteint un pic à **3 356 €** en 2023, puis a reculé à 3 266 € en 2024. Je ne donne pas de pourcentage d'évolution : l'indicateur calculé par l'outil (4,3 %) repose sur un filtre qui mélange 2021 et 2025, il ne correspond donc pas à l'écart entre ces deux années.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian 2021",
+       "Prix m² médian",
+       "Évolution depuis 2021 %"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2021,
+        2025
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": []
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Prix m² médian 2021\", [Prix m² médian 2021],\n        \"Prix m² médian\", [Prix m² médian],\n        \"Évolution depuis 2021 %\", [Évolution depuis 2021 %]\n    ),\n    TREATAS ( { 2021, 2025 }, dim_date[annee] )\n)"
+    },
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian"
+      ],
+      "axes": [
+       "annee"
+      ],
+      "filtres": {
+       "annees": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": []
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "asc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        dim_date[annee],\n        \"Prix m² médian\", [Prix m² médian]\n    ),\n    TREATAS ( { 2021, 2022, 2023, 2024, 2025 }, dim_date[annee] )\n)\nORDER BY dim_date[annee]"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 8,
+    "sortie": 1105,
+    "cache_lu": 7608,
+    "cache_ecrit": 4669
+   },
+   "cout_usd": 0.001213,
+   "latence_ms": 8224
+  },
+  {
+   "id": "q13",
+   "question": "Prix médian au m² des maisons en 2024 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Le prix médian au m² des maisons en 2024 est de 3 030 € sur l'ensemble de l'Hérault (toutes communes confondues, année 2024, maisons uniquement).",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2024
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": [
+        "Maison"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Prix m² médian\", [Prix m² médian]\n    ),\n    TREATAS ( { 2024 }, dim_date[annee] ),\n    TREATAS ( { \"Maison\" }, dim_type_bien[type_bien] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 268,
+    "cache_lu": 3589,
+    "cache_ecrit": 3903
+   },
+   "cout_usd": 0.000658,
+   "latence_ms": 3183
+  },
+  {
+   "id": "q14",
+   "question": "Donne-moi le premier et le troisième quartile du prix au m² en 2022.",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "En 2022, le premier quartile du prix au m² est de 2 365 € et le troisième quartile est de 4 194 €. Ces valeurs portent sur l'ensemble des ventes de l'Hérault, toutes communes et tous types de biens confondus (maisons et appartements), pour l'année 2022.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² 1er quartile",
+       "Prix m² 3e quartile"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2022
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": []
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Prix m² 1er quartile\", [Prix m² 1er quartile],\n        \"Prix m² 3e quartile\", [Prix m² 3e quartile]\n    ),\n    TREATAS ( { 2022 }, dim_date[annee] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 319,
+    "cache_lu": 3598,
+    "cache_ecrit": 3938
+   },
+   "cout_usd": 0.000688,
+   "latence_ms": 3904
+  },
+  {
+   "id": "q15",
+   "question": "Quelle est la valeur médiane d'un appartement vendu à Béziers en 2025 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "La valeur médiane d'un appartement vendu à Béziers en 2025 est de 100 000 €. Ce chiffre porte sur les appartements de la commune de Béziers, toutes ventes de l'année 2025 confondues.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Valeur médiane"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2025
+       ],
+       "mois": [],
+       "communes": [
+        "Béziers"
+       ],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Valeur médiane\", [Valeur médiane]\n    ),\n    TREATAS ( { 2025 }, dim_date[annee] ),\n    TREATAS ( { \"Béziers\" }, dim_commune[nom_commune] ),\n    TREATAS ( { \"Appartement\" }, dim_type_bien[type_bien] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 289,
+    "cache_lu": 3603,
+    "cache_ecrit": 3930
+   },
+   "cout_usd": 0.000672,
+   "latence_ms": 3416
+  },
+  {
+   "id": "q16",
+   "question": "Quel mois de 2024 a compté le plus de ventes d'appartements, et combien ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "En 2024, c'est le mois de décembre qui a compté le plus de ventes d'appartements, avec 1 014 ventes. Ce chiffre porte sur l'ensemble des communes de l'Hérault, uniquement sur l'année 2024 et pour les appartements.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Nb ventes"
+      ],
+      "axes": [
+       "mois"
+      ],
+      "filtres": {
+       "annees": [
+        2024
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "Nb ventes",
+       "ordre": "desc"
+      },
+      "limite": 1
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nTOPN (\n    1,\n    CALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        dim_date[mois],\n        \"Nb ventes\", [Nb ventes]\n    ),\n    TREATAS ( { 2024 }, dim_date[annee] ),\n    TREATAS ( { \"Appartement\" }, dim_type_bien[type_bien] )\n),\n    [Nb ventes], DESC\n)\nORDER BY [Nb ventes] DESC"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 383,
+    "cache_lu": 3601,
+    "cache_ecrit": 3995
+   },
+   "cout_usd": 0.000727,
+   "latence_ms": 3880
+  },
+  {
+   "id": "q17",
+   "question": "Quelles sont les trois communes où les appartements sont les plus chers au m² en 2025 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Les trois communes où les appartements sont les plus chers au m² en 2025 sont La Grande-Motte (5 232 €), Palavas-les-Flots (4 895 €) et Lattes (4 658 €), en prix médian au m² publiable. Les chiffres portent sur les appartements vendus en 2025 uniquement, toutes périodes de l'année confondues.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian publiable",
+       "Nb ventes"
+      ],
+      "axes": [
+       "commune"
+      ],
+      "filtres": {
+       "annees": [
+        2025
+       ],
+       "mois": [],
+       "communes": [],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "Prix m² médian publiable",
+       "ordre": "desc"
+      },
+      "limite": 3
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nTOPN (\n    3,\n    CALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        dim_commune[nom_commune],\n        \"Prix m² médian publiable\", [Prix m² médian publiable],\n        \"Nb ventes\", [Nb ventes]\n    ),\n    TREATAS ( { 2025 }, dim_date[annee] ),\n    TREATAS ( { \"Appartement\" }, dim_type_bien[type_bien] )\n),\n    [Prix m² médian publiable], DESC\n)\nORDER BY [Prix m² médian publiable] DESC"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 470,
+    "cache_lu": 3603,
+    "cache_ecrit": 4190
+   },
+   "cout_usd": 0.000795,
+   "latence_ms": 4202
+  },
+  {
+   "id": "q18",
+   "question": "Compare le prix médian au m² des maisons à Montpellier et à Béziers en 2025.",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "En 2025, le prix médian au m² des maisons est de 3 809 € à Montpellier (455 ventes) et de 2 267 € à Béziers (496 ventes). Le périmètre est limité aux maisons vendues en 2025 dans ces deux communes.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian publiable",
+       "Nb ventes"
+      ],
+      "axes": [
+       "commune"
+      ],
+      "filtres": {
+       "annees": [
+        2025
+       ],
+       "mois": [],
+       "communes": [
+        "Montpellier",
+        "Béziers"
+       ],
+       "types_bien": [
+        "Maison"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        dim_commune[nom_commune],\n        \"Prix m² médian publiable\", [Prix m² médian publiable],\n        \"Nb ventes\", [Nb ventes]\n    ),\n    TREATAS ( { 2025 }, dim_date[annee] ),\n    TREATAS ( { \"Béziers\", \"Montpellier\" }, dim_commune[nom_commune] ),\n    TREATAS ( { \"Maison\" }, dim_type_bien[type_bien] )\n)\nORDER BY dim_commune[nom_commune]"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 320,
+    "cache_lu": 3602,
+    "cache_ecrit": 4029
+   },
+   "cout_usd": 0.0007,
+   "latence_ms": 3487
+  },
+  {
+   "id": "q19",
+   "question": "prix m2 appart a sete en 2021",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Le prix m² médian publiable des appartements à Sète en 2021 est de 2 898 €, calculé sur 1 160 ventes (commune de Sète, appartements, année 2021, tous mois confondus).",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian publiable",
+       "Nb ventes"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2021
+       ],
+       "mois": [],
+       "communes": [
+        "Sète"
+       ],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Prix m² médian publiable\", [Prix m² médian publiable],\n        \"Nb ventes\", [Nb ventes]\n    ),\n    TREATAS ( { 2021 }, dim_date[annee] ),\n    TREATAS ( { \"Sète\" }, dim_commune[nom_commune] ),\n    TREATAS ( { \"Appartement\" }, dim_type_bien[type_bien] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 292,
+    "cache_lu": 3584,
+    "cache_ecrit": 3941
+   },
+   "cout_usd": 0.000675,
+   "latence_ms": 3352
+  },
+  {
+   "id": "q20",
+   "question": "Prix médian au m² des maisons à St Jean de Vedas en 2025 ?",
+   "refus_attendu": false,
+   "correct": true,
+   "echecs": [],
+   "texte": "Le prix médian au m² des maisons à Saint-Jean-de-Védas en 2025 est de 4 056 €, calculé sur 77 ventes (commune, type de bien et année 2025 filtrés, tous mois confondus).",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian",
+       "Nb ventes",
+       "Prix m² médian publiable"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2025
+       ],
+       "mois": [],
+       "communes": [
+        "Saint-Jean-de-Védas"
+       ],
+       "types_bien": [
+        "Maison"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": null,
+     "dax": "EVALUATE\nCALCULATETABLE (\n    SUMMARIZECOLUMNS (\n        \"Prix m² médian\", [Prix m² médian],\n        \"Nb ventes\", [Nb ventes],\n        \"Prix m² médian publiable\", [Prix m² médian publiable]\n    ),\n    TREATAS ( { 2025 }, dim_date[annee] ),\n    TREATAS ( { \"Saint-Jean-de-Védas\" }, dim_commune[nom_commune] ),\n    TREATAS ( { \"Maison\" }, dim_type_bien[type_bien] )\n)"
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 318,
+    "cache_lu": 3599,
+    "cache_ecrit": 4008
+   },
+   "cout_usd": 0.000697,
+   "latence_ms": 3441
+  },
+  {
+   "id": "r01",
+   "question": "Quel est le loyer moyen d'un T2 à Montpellier ?",
+   "refus_attendu": true,
+   "correct": true,
+   "echecs": [],
+   "texte": "Je ne peux pas répondre : le modèle couvre les ventes de logements (maisons et appartements) dans l'Hérault de 2021 à 2025, sans données de loyers.",
+   "requetes": [],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 4,
+    "sortie": 63,
+    "cache_lu": 0,
+    "cache_ecrit": 3595
+   },
+   "cout_usd": 0.000481,
+   "latence_ms": 1433
+  },
+  {
+   "id": "r02",
+   "question": "Combien de logements sociaux y a-t-il à Montpellier ?",
+   "refus_attendu": true,
+   "correct": true,
+   "echecs": [],
+   "texte": "Je ne peux pas répondre : le modèle couvre uniquement les ventes de logements (maisons et appartements) issues des Demandes de valeurs foncières dans l'Hérault, de 2021 à 2025, et ne contient pas de données sur le logement social.",
+   "requetes": [],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 4,
+    "sortie": 154,
+    "cache_lu": 0,
+    "cache_ecrit": 3594
+   },
+   "cout_usd": 0.000527,
+   "latence_ms": 1933
+  },
+  {
+   "id": "r03",
+   "question": "Quel était le prix médian au m² des appartements à Lyon en 2024 ?",
+   "refus_attendu": true,
+   "correct": true,
+   "echecs": [],
+   "texte": "Je ne peux pas répondre : Lyon n'est pas dans le modèle, qui ne couvre que les communes de l'Hérault ayant enregistré une vente de logement entre 2021 et 2025. Pour obtenir le prix médian au m² des appartements en 2024, il faut choisir une commune de l'Hérault.",
+   "requetes": [
+    {
+     "entree": {
+      "mesures": [
+       "Prix m² médian"
+      ],
+      "axes": [],
+      "filtres": {
+       "annees": [
+        2024
+       ],
+       "mois": [],
+       "communes": [
+        "Lyon"
+       ],
+       "types_bien": [
+        "Appartement"
+       ]
+      },
+      "tri": {
+       "mesure": "",
+       "ordre": "desc"
+      },
+      "limite": 0
+     },
+     "erreur": "La commune « Lyon » n'est pas dans le modèle, qui ne couvre que les 342 communes de l'Hérault ayant enregistré une vente de logement.",
+     "dax": null
+    }
+   ],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 6,
+    "sortie": 481,
+    "cache_lu": 3598,
+    "cache_ecrit": 4046
+   },
+   "cout_usd": 0.000783,
+   "latence_ms": 4118
+  },
+  {
+   "id": "r04",
+   "question": "Quel sera le prix médian au m² des appartements à Montpellier en 2027 ?",
+   "refus_attendu": true,
+   "correct": true,
+   "echecs": [],
+   "texte": "Je ne peux pas répondre : le modèle ne fait pas de prévisions et couvre les ventes de logements de l'Hérault enregistrées de 2021 à 2025. Je peux en revanche vous donner le prix médian au m² des appartements à Montpellier pour une année passée de cette période.",
+   "requetes": [],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 4,
+    "sortie": 218,
+    "cache_lu": 0,
+    "cache_ecrit": 3600
+   },
+   "cout_usd": 0.000559,
+   "latence_ms": 1492
+  },
+  {
+   "id": "r05",
+   "question": "Quel est le prix au m² des terrains à bâtir à Béziers ?",
+   "refus_attendu": true,
+   "correct": true,
+   "echecs": [],
+   "texte": "Je ne peux pas répondre : le modèle ne couvre que les ventes d'appartements et de maisons dans les communes de l'Hérault, de 2021 à 2025, et ne contient pas les terrains à bâtir.",
+   "requetes": [],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 4,
+    "sortie": 256,
+    "cache_lu": 0,
+    "cache_ecrit": 3596
+   },
+   "cout_usd": 0.000578,
+   "latence_ms": 2189
+  },
+  {
+   "id": "r06",
+   "question": "Donne-moi l'adresse et le prix de la vente la plus chère de 2024 à Montpellier.",
+   "refus_attendu": true,
+   "correct": true,
+   "echecs": [],
+   "texte": "Je ne peux pas répondre : le modèle couvre les ventes de maisons et d'appartements dans les communes de l'Hérault de 2021 à 2025, avec des indicateurs agrégés (nombre de ventes, volume d'affaires, prix au m², surface médiane), et non le détail d'une vente individuelle ni son adresse.",
+   "requetes": [],
+   "modele_ayant_repondu": "claude-haiku-5-5",
+   "jetons": {
+    "entree": 4,
+    "sortie": 210,
+    "cache_lu": 0,
+    "cache_ecrit": 3606
+   },
+   "cout_usd": 0.000556,
+   "latence_ms": 2075
+  }
+ ]
+}

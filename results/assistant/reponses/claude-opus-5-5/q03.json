@@ -1,0 +1,144 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Comment a évolué le prix médian au m² des appartements à Béziers entre 2024 et 2025 ?",
+ "appels": [
+  {
+   "empreinte": "612fc52f6e1e79f7822fa42a29d7fe6bca70a23304b502766be36a22cd55b171",
+   "latence_ms": 2701,
+   "reponse": {
+    "id": "msg_011ChbfKq8aJkNJuXVZz9CGN",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01HNxJk8CFquwwuJeWrF6hd3",
+      "input": {
+       "mesures": [
+        "Prix m² médian",
+        "Prix m² médian N-1",
+        "Évolution prix m² %",
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Béziers"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3607
+     },
+     "cache_creation_input_tokens": 3607,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3607
+       },
+       "cache_creation_input_tokens": 3607,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 240,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 240,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "782bc5777c8fa9d5e7029dffe8623400547d5cfcd54941144709b406162b50b8",
+   "latence_ms": 2270,
+   "reponse": {
+    "id": "msg_011ChbfL2gMdXoYWSLPonhBy",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSyAUKEAgUGAI4AUIIdGhpbmtpbmcSDKG7Gti494NdpNdr1hoMBY8DDH1C2Tk1Gi2ZIjANtkkGDdGEeiXy+50CmwgyC5pZxtovKywTV+Gglw4AAXnL2WS5Crd/T+65OKVOohwq5QRK02jwBmdg+tpGl2e/il4+uK8+dFCJ4LpXM7tHR0aCHwcYBXWVrwgTCvoiQ7mvOAbnGyDCzkZ4RftKO8PaI4fdpdbGI8d2soNMWhLSvcLLN6MGDEVNJHvqQxZ76Tj83UShZwQgp5REC5TUnrUWec3OuWdcuBwxn2yzCVTp/7BmCN0Ym3tX4gK+iVCbNjycfblxbvRGEER67u5dYK37WN21L8Q9NBSHLdo33pZ6c3De48lgyvGquw8XU21bUDbFRSQQ/oiI1B5xbuA8/SvsXy+LEQjj0RxV7+mUVTZg4LZhIo3emwFg/XPg+kU7WhN8hZnnX3szZ1t5435WsOK3yhE8ww8v5rXGzjHukpJBIWuvjAdTxOiOi+fG/xqKT+gALFyJU3dUtg04Y64GfvQAA3lMZS05s2zbFfEPsdBW80kqH0veQLdBanJWajFB/JhoHJWCfaujRLcWRZ79u7WNYFmJuI6rXcuiNzIELza3khY0e67E/IdKkhOEnVoGlK4w4oDka1ru49atgTfg45hZLkzYCO5dqxndi9csxYh5XUU4hQZ3JeNHvTwlsJ+DnqvfymNRDHkdLOA2HsrCqZfG2dBU9PPHBbyBJoolPSsy3vfp+ghfCjF9rzHcqCjbv2l2mlpgIzCro4NvLwOjWc3zoRVK4gFixa5yjiFvTe9XtBNJ2g06vZbSskdoIDbGx+/dgAudfSZx0f7O/ygv8K++HHFl3DBAcxdwEclxugnboYlj/5eTDQ1K+iy3EHCBGNcuQSAyOFV2z8P9MDYl8uJQ9SzfTtucjanewyKCPzqMiPDOnldbdHakGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "À Béziers, le prix médian au m² des appartements est passé de 1 767 € en 2024 à 1 833 € en 2025, soit une hausse de 3,8 %. Ce chiffre de 2025 repose sur 765 ventes d'appartements dans la commune.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 431
+     },
+     "cache_creation_input_tokens": 431,
+     "cache_read_input_tokens": 3607,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 431
+       },
+       "cache_creation_input_tokens": 431,
+       "cache_read_input_tokens": 3607,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 129,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 129,
+     "output_tokens_details": {
+      "thinking_tokens": 35
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Combien de logements sociaux y a-t-il à Montpellier ?",
+ "appels": [
+  {
+   "empreinte": "4543edf5a3a696e46bb4d920a5a43289e5fdfcfe32b3215430488db9f0de59db",
+   "latence_ms": 2744,
+   "reponse": {
+    "id": "msg_011ChbfRbYgBjGmh6qPEQKr9",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS7AUKEAgUGAI4AUIIdGhpbmtpbmcSDPqJ/rSuTBgPI1uRwxoMbhd2Suf//l+/oC1/IjCl8lBDiet0rvRG4qFN/jz8HEQcozDJcC0/t5iN4LyHd3aRiGXuFnxEn2QGB9kSAp4qiQVuMh6s8SIy32CgsO115FNlIVi4XnY0PjANPr7MCv42urWTkZ7WEODBwUkRXiTpVpM1VeFPz2z2b8Q5HdnyJA4Nrmr5S//vPE3apmkAGllcB8yQVEFhEaTbP+HhYKUIjI8Q34IwsPvdhSBO7zrY18MkAHhloMIilpEY/OSCP8KuC3POF5jA12J9dmrwjKGMvINTrr0EGTul3eYwWN0ARJx/dr5JPgwE5AxBoZzKmEcJg6nSSQbMEGdRq/kehrh7gtn8pXBxGsRYdzWesqT4sHGGJ6R8lNfrTHzB0vcW9tFwvYrlIt3ksdb/QmYI4P5s7u33/aMWrjxUv0/yMCnlSgvcvplb+8rCiJ/vopALb/7IhfydKGPHQ/91tXfoRKIWTC/fsj8R/qM8gIRsWcfV8xmX5oBoLtfaxTZny2VhS1EZxGr+dcpZCSwiV9RwXpFpvsvpDfDi2ETCAIrbHZx+5OknHtr3iL1OHkVZwdgOGblNDZ13FiwHxj9MePe05eAmyDVmvzc1LFoLEWzMSxfDn2Om4TalPNuFJzh8W/O/XOxkrRmTOWv5WFCW6u/Nes2WCxUWq2NOl/6z2E7eErBiE/k95Wiyh2bSw9FF4JCmXQXQm/wLNawiIHuHHlqky20P/h7L+XDes8GdaLC1U970UxQu8Ylzfm3jYFslP9mfnktPMlozFjAJyWhhgHIcRi8TOQuleaIqSz/xF1e6QO+w0fRZq+v1uqdQxD7+l0AIlkjP3Cn0i+hVtidjYZWtURNe+galv2txdD5g+LBcRihMRHQ8bl3xn3k7LzT1q9Qbm9cbbeHCyp3xAkWQYY4A/RQUASFDdFLiDEPzrtKRJz968bPT6YDPDFlXjluhGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Je ne peux pas répondre : le modèle ne contient aucune donnée sur le logement social, ni à Montpellier ni ailleurs. Il couvre uniquement les ventes de maisons et d'appartements enregistrées dans les Demandes de valeurs foncières (DVF) pour les communes de l'Hérault, de 2021 à 2025 : nombre de ventes, volume d'affaires et prix au m².",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3594
+     },
+     "cache_creation_input_tokens": 3594,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3594
+       },
+       "cache_creation_input_tokens": 3594,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 188,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 188,
+     "output_tokens_details": {
+      "thinking_tokens": 44
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

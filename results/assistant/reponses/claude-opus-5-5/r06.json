@@ -1,0 +1,63 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Donne-moi l'adresse et le prix de la vente la plus chère de 2024 à Montpellier.",
+ "appels": [
+  {
+   "empreinte": "c50b4a5d3cd0dcde036e3c23b3b2647f30de335865514010bc76673b981accc5",
+   "latence_ms": 3797,
+   "reponse": {
+    "id": "msg_011ChbfSQEKW493e61TPhC3t",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSqgcKEAgUGAI4AUIIdGhpbmtpbmcSDMcJ1S2ko5bq1MskABoM9JBQcXblrNmQRBVOIjCSmXtKWviV6BhkCBRXKKGbQGX8rS9nX01R6MdCQlpEH+3Cmsb2wCLEmJEEByINspoqxwb/FyEJFOM8CSzD+lMg5DUxvNnuOKl/TsmIuIAAsbYQCfRaILoJAuuaLSd9xj5dygx5NL499pBHttzAZaKupYzY6VtzUHXf3+osMa+eSnqQnH/J9FJn0KzsmQ+06H60lC6263k7NeweqXFuKVtCAmASlCwFw0bVmB9zYtZXjaHZEagaJpFWNhG5Z9Od/d6AgtlQVni9jgBHFDDsvuJ7wSWPncWi8JWk5HP6jfCIPzIPmbSqfj2Kh0+DeBS4Shedx8MokWLNps4C5D7mqEspMbWTkFEwVvUglLRt4ohxWtFJbyBIVEKjoa7w2uiLfi0NyGIxXaxJA7yvS6L+0F4CamBmVjlxqV2r5BQzYq76Aik0S8IVdSVyRKPGHlY7n5Tl5zrIh46mL/hrpwFczmR/BRWkig0sHOQW5Biz54h2J6nsqoIJ4zOD0ajdtDGKeLVEndWwenu/ocCbVyh3cZaF9ixzHDe7gYjxYx+vCmaiUeARhLnP6MORYZdkTcvRXLLa10pp/S69c9Bc5aUPiOc1nGH5PcdUEeMhtMluEwUFXXD9Nenx1y6yG2CMGZNiVjAEmBE9lGkNaRBNhnNU3p8Sfz7ZB42Cu3vmc1qAgB/Uis+9qzkRtwpvKg65KDk9TfNtsqI5hBkQ8pMLDU8bNKGiYNRNjFGSwuS1nKgKDYZHsoH0FaMycGFjAGRnU4T6jrMR0AIgj4O+odoR6W4nDpyg84LjH0bAlWNKkSwmeDIBRn7qlVbAXpl9pGHDj2ohDvzAdicU+kKft+DjH+LGGWYX+0+x3J1H6OBJ6Ee+HWVZMEpCz1+4Il+PmTlS6wQFBR/Fj4OPK2E4AlHdP6zWSgG0EUSHX0EWUbhwJmQd/Axn+Z4PZNON19KMssY8ivXzw1ao9oOhBOaDkur+UwZ/8RWNi2juw8LAZ5ENKnrFi6n5I0gZVlmMJOnHcmvRtCAUCuZqwsOTXXkL0vah7w+nmyZEx9Ak+f1Sh3i1pbyQEEtIr9rHxTYR8SKUV+s8ueBd729rJrzyYR7i2ErMXmbjFaQiPA0kOeTEUIjf1Nf74haTCJl0rJTABMhvZpLebtsxmmoziG7Rz/6coU3TLppYB4e6G8ELhAYpSeIUfRgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Je ne peux pas répondre : le modèle ne contient ni l'adresse ni le prix d'une vente en particulier. Il donne seulement des indicateurs agrégés sur les ventes de maisons et d'appartements dans les communes de l'Hérault de 2021 à 2025, comme le nombre de ventes, le volume d'affaires, les prix au m² (médiane, moyenne, quartiles), la valeur médiane et la surface médiane. Je peux par exemple vous donner la valeur médiane ou le 3e quartile du prix au m² à Montpellier en 2024.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3606
+     },
+     "cache_creation_input_tokens": 3606,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3606
+       },
+       "cache_creation_input_tokens": 3606,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 306,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 306,
+     "output_tokens_details": {
+      "thinking_tokens": 106
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

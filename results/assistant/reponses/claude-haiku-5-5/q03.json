@@ -1,0 +1,118 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Comment a évolué le prix médian au m² des appartements à Béziers entre 2024 et 2025 ?",
+ "appels": [
+  {
+   "empreinte": "0979b643f8495f94baebcec26872d93df390733e7ed1c2df96c16827a8bfa888",
+   "latence_ms": 1191,
+   "reponse": {
+    "id": "msg_011ChbfUrD4LmPRCLcKWzPho",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01TSMSiEFfff6P6fifjYzohz",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Prix m² médian",
+        "Prix m² médian N-1",
+        "Évolution prix m² %"
+       ],
+       "axes": [
+        "annee"
+       ],
+       "filtres": {
+        "annees": [
+         2024,
+         2025
+        ],
+        "mois": [],
+        "communes": [
+         "Béziers"
+        ],
+        "types_bien": [
+         "Appartement"
+        ]
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "asc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3607
+     },
+     "cache_creation_input_tokens": 3607,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 239,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "84449c81d694834f82caf38f1002ed2e8fa7453c32b28cd9278924f2454a2670",
+   "latence_ms": 2263,
+   "reponse": {
+    "id": "msg_011ChbfUx34UdqiChzXvhmsn",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS5gYKEAgUGAI4AUIIdGhpbmtpbmcSDLdqj+qWNss6qszbQBoMFvM9rLi1dGBQrce4IjCihw63enIGLpmv7ibFcBtTZ+CBvp6MxdO6/EiYxH8PPpAgyDNfGUL1bEwRxj8GAuUqgwa7WBh/YOE2D9zI2tZc4RBRnLZWLhtE3PK5AgBYNlMFcOGuGs868EXbwMEOqTHYdIxa22ATigOHeFOWpvxgQkeBOWkck/2i/QshckxsQRHqt+ip+3fRK4JbIXJqG2A3INgoKqNTAahjWGWwCyCvjKhP7/xKijXpqQnijAFplzRqoK4KuJ1qh9UTdbpKC+QwHgZdUJyrEp1egMdeKHfv1Pn6Q5/CD1GCciEW0hrtcpoZ+nYOFY+n+2D1SVRpgFn+RzQVnrGc21orkZng/x5iGmVDhPyuLJfK8Jv5SL1DV834mm9IqIN5dQaRXN8kc11Q6Ax14UKrkhL7tIGMM+ymtxM+xdj4DIARvgjtahMyvAW4nSczVKFzZ5zs/k9fmRgtxKV71L+ztcUb4wytU3jYWTxhZjaaFNzd4Hq4HeBPYgKhraVaps01UASoI8H7PxLk5ehr9Stv1rFIl5nZ5KaCgxGT7GqyEM+wiyUmqaqrgKypw/gpdhih3sQ2AaJ941LbBzu4RTPjUeD5X6JPp5Icz/oGl6YegOchD1Mux3ewQG0pH2zy1/hzJamBG6COmWjdVF8Pa8JJi/3h5jJryddefrFOp/nXg07iia5hbHZhGIxvsSGzKvYQAP1oxIJ2/krO6PdR+VE9v68nMMGsBDLAW7GodVAFOI7cvax0z472+GXLCsg4m/DEWvUdn/rf7kksjgOp4oExSaAk19oryRGKd31i+GYV7KoJwPuJduyOAHRBSzh5EdXGv98bvgRZ8gwUNY/sqV+GX9wB3ZN0eTXaigLVsk08qzHZ1sqg/8o/Blp/qHBe/kxhOWC7JWxlF7yjb46qGFJKMKmQxptZbYd7jbRALJCA8C4St1rgQjIarlFthjmI4l31U/cMEwWfXuY+/uhOnDAV0D0EN/Afua7QOVR8YBEc0NBYAz694XBJn+iTGxwQka2mf/muWMgBJJXxSkJFqUJq4068Dkyxuw9g2+A/3E+Tt9o0/3QoLQyqROMFqt1DNSN/Nt6VoeDPPfnSeM+t+zYYAQ==",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "text": "Le prix médian au m² des appartements à Béziers est passé de 1 767 € en 2024 à 1 833 € en 2025, soit une évolution de 3,8 %. Ces chiffres concernent uniquement la commune de Béziers et les appartements.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 495
+     },
+     "cache_creation_input_tokens": 495,
+     "cache_read_input_tokens": 3607,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 189,
+     "output_tokens_details": {
+      "thinking_tokens": 100
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

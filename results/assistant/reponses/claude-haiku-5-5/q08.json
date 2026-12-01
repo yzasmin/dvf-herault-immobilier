@@ -1,0 +1,102 @@
+{
+ "modele": "claude-haiku-5-5",
+ "effort": "medium",
+ "question": "Combien de ventes de logements le modèle contient-il au total ?",
+ "appels": [
+  {
+   "empreinte": "0e1cb4674bb7c914b67b3ff95280443e7ec66ea6e64f373a553f9f521bbfe544",
+   "latence_ms": 1016,
+   "reponse": {
+    "id": "msg_011ChbfWLp38xAM6TyHwWt6q",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01LmabXwu6rWNSi8uMqKS6AK",
+      "caller": {
+       "type": "direct"
+      },
+      "input": {
+       "mesures": [
+        "Nb ventes"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3592
+     },
+     "cache_creation_input_tokens": 3592,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 193,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "f61f703bd5bd3c83e8846ef0f8e0a98a018a35bf6a2d31af1445abf40969ee0e",
+   "latence_ms": 1509,
+   "reponse": {
+    "id": "msg_011ChbfWRCDVuf1fvGiYrXEu",
+    "container": null,
+    "content": [
+     {
+      "text": "Le modèle contient 105 463 ventes de logements dans l'Hérault, toutes communes, tous types de biens (maisons et appartements) confondus, de 2021 à 2025.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 283
+     },
+     "cache_creation_input_tokens": 283,
+     "cache_read_input_tokens": 3592,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 64,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}

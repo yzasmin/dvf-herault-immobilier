@@ -1,0 +1,132 @@
+{
+ "modele": "claude-opus-5-5",
+ "effort": "medium",
+ "question": "Quelle part des ventes concernait des maisons en 2022 ?",
+ "appels": [
+  {
+   "empreinte": "68911c5b4a35853c5458abff05db0f339746c75d5413d14faed3557a4f17e6da",
+   "latence_ms": 2962,
+   "reponse": {
+    "id": "msg_011ChbfLxVNUR5PHhyErTVFH",
+    "container": null,
+    "content": [
+     {
+      "id": "toolu_01NHVXDxBZk9x2Lr3cxbCWiV",
+      "input": {
+       "mesures": [
+        "Part des maisons %"
+       ],
+       "axes": [],
+       "filtres": {
+        "annees": [
+         2022
+        ],
+        "mois": [],
+        "communes": [],
+        "types_bien": []
+       },
+       "tri": {
+        "mesure": "",
+        "ordre": "desc"
+       },
+       "limite": 0
+      },
+      "name": "interroger_modele",
+      "type": "tool_use",
+      "caller": {
+       "type": "direct"
+      }
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 3593
+     },
+     "cache_creation_input_tokens": 3593,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 3593
+       },
+       "cache_creation_input_tokens": 3593,
+       "cache_read_input_tokens": 0,
+       "input_tokens": 4,
+       "model": null,
+       "output_tokens": 196,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 196,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  },
+  {
+   "empreinte": "32b85ce4d6f07ba08fa46b745b63c1e05c9a9a6cfbaa78905fec921f946aa2e2",
+   "latence_ms": 3232,
+   "reponse": {
+    "id": "msg_011ChbfMB9cpX1qiGVB6D9ev",
+    "container": null,
+    "content": [
+     {
+      "text": "En 2022, les maisons représentaient 44,5 % des ventes de logements dans l'Hérault. Ce chiffre porte sur toutes les communes du département et sur l'année entière, appartements et maisons compris.",
+      "type": "text"
+     }
+    ],
+    "diagnostics": null,
+    "model": "claude-opus-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 291
+     },
+     "cache_creation_input_tokens": 291,
+     "cache_read_input_tokens": 3593,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "iterations": [
+      {
+       "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 291
+       },
+       "cache_creation_input_tokens": 291,
+       "cache_read_input_tokens": 3593,
+       "input_tokens": 2,
+       "model": null,
+       "output_tokens": 75,
+       "type": "message"
+      }
+     ],
+     "output_tokens": 75,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    }
+   }
+  }
+ ]
+}
